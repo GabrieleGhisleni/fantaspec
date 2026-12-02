@@ -24,15 +24,15 @@
     "next": {
       "h2h": [
         "W",
-        "W",
         "D",
-        "W",
+        "L",
+        "D",
         "W"
       ],
       "home": false,
-      "kickoff": "2026-11-30T18:30:00+01:00",
-      "matchday": 13,
-      "opponent": "lecce"
+      "kickoff": "2026-12-06T15:00:00+01:00",
+      "matchday": 14,
+      "opponent": "lazio"
     },
     "played": 12,
     "points": 15,
@@ -102,15 +102,15 @@
     "next": {
       "h2h": [
         "L",
-        "D",
-        "D",
         "L",
+        "L",
+        "D",
         "W"
       ],
-      "home": true,
-      "kickoff": "2026-11-30T20:45:00+01:00",
-      "matchday": 13,
-      "opponent": "milan"
+      "home": false,
+      "kickoff": "2026-12-07T20:45:00+01:00",
+      "matchday": 14,
+      "opponent": "fiorentina"
     },
     "played": 12,
     "points": 16,
@@ -408,16 +408,16 @@
     "name": "Lecce",
     "next": {
       "h2h": [
-        "L",
-        "L",
         "D",
+        "L",
+        "L",
         "L",
         "L"
       ],
-      "home": true,
-      "kickoff": "2026-11-30T18:30:00+01:00",
-      "matchday": 13,
-      "opponent": "atalanta"
+      "home": false,
+      "kickoff": "2026-12-05T20:45:00+01:00",
+      "matchday": 14,
+      "opponent": "napoli"
     },
     "played": 12,
     "points": 10,
@@ -448,15 +448,15 @@
     "next": {
       "h2h": [
         "W",
-        "D",
-        "D",
+        "L",
         "W",
+        "D",
         "L"
       ],
-      "home": false,
-      "kickoff": "2026-11-30T20:45:00+01:00",
-      "matchday": 13,
-      "opponent": "cagliari"
+      "home": true,
+      "kickoff": "2026-12-06T20:45:00+01:00",
+      "matchday": 14,
+      "opponent": "parma"
     },
     "played": 12,
     "points": 27,
