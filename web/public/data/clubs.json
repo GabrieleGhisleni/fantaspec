@@ -117,18 +117,18 @@
   },
   "como": {
     "away": {
-      "ga": 9,
+      "ga": 11,
       "gf": 13,
-      "played": 7
+      "played": 8
     },
     "form": [
       "W",
-      "W",
       "L",
       "W",
-      "W"
+      "W",
+      "L"
     ],
-    "ga": 10,
+    "ga": 12,
     "gf": 23,
     "home": {
       "ga": 1,
@@ -140,14 +140,16 @@
     "next": {
       "h2h": [
         "D",
-        "W"
+        "L",
+        "L",
+        "D"
       ],
-      "home": false,
-      "kickoff": "2026-12-05T15:00:00+01:00",
-      "matchday": 14,
-      "opponent": "monza"
+      "home": true,
+      "kickoff": "2026-12-12T20:45:00+01:00",
+      "matchday": 15,
+      "opponent": "bologna"
     },
-    "played": 13,
+    "played": 14,
     "points": 29,
     "position": 5
   },
@@ -198,34 +200,34 @@
     },
     "form": [
       "W",
+      "L",
+      "L",
       "W",
-      "L",
-      "L",
-      "W"
+      "D"
     ],
-    "ga": 20,
-    "gf": 28,
+    "ga": 24,
+    "gf": 32,
     "home": {
-      "ga": 6,
-      "gf": 19,
-      "played": 7
+      "ga": 10,
+      "gf": 23,
+      "played": 8
     },
     "key": "frosinone",
     "name": "Frosinone",
     "next": {
       "h2h": [
+        "D",
         "L",
-        "L",
-        "L",
+        "D",
         "L"
       ],
-      "home": true,
-      "kickoff": "2026-12-05T18:00:00+01:00",
-      "matchday": 14,
-      "opponent": "inter"
+      "home": false,
+      "kickoff": "2026-12-11T20:45:00+01:00",
+      "matchday": 15,
+      "opponent": "udinese"
     },
-    "played": 13,
-    "points": 23,
+    "played": 14,
+    "points": 24,
     "position": 6
   },
   "genoa": {
@@ -269,19 +271,19 @@
   },
   "inter": {
     "away": {
-      "ga": 10,
-      "gf": 13,
-      "played": 6
+      "ga": 14,
+      "gf": 17,
+      "played": 7
     },
     "form": [
-      "W",
       "L",
       "W",
       "D",
-      "W"
+      "W",
+      "D"
     ],
-    "ga": 17,
-    "gf": 36,
+    "ga": 21,
+    "gf": 40,
     "home": {
       "ga": 7,
       "gf": 23,
@@ -294,15 +296,16 @@
         "W",
         "W",
         "W",
-        "W"
+        "W",
+        "D"
       ],
-      "home": false,
-      "kickoff": "2026-12-05T18:00:00+01:00",
-      "matchday": 14,
-      "opponent": "frosinone"
+      "home": true,
+      "kickoff": "2026-12-13T15:00:00+01:00",
+      "matchday": 15,
+      "opponent": "torino"
     },
-    "played": 13,
-    "points": 32,
+    "played": 14,
+    "points": 33,
     "position": 3
   },
   "juventus": {
@@ -386,18 +389,18 @@
   "lecce": {
     "away": {
       "ga": 13,
-      "gf": 7,
-      "played": 7
+      "gf": 8,
+      "played": 8
     },
     "form": [
       "L",
-      "L",
       "D",
       "L",
-      "L"
+      "L",
+      "W"
     ],
     "ga": 27,
-    "gf": 13,
+    "gf": 14,
     "home": {
       "ga": 14,
       "gf": 6,
@@ -407,19 +410,19 @@
     "name": "Lecce",
     "next": {
       "h2h": [
+        "L",
         "D",
-        "L",
-        "L",
-        "L",
-        "L"
+        "W",
+        "D",
+        "W"
       ],
-      "home": false,
-      "kickoff": "2026-12-05T20:45:00+01:00",
-      "matchday": 14,
-      "opponent": "napoli"
+      "home": true,
+      "kickoff": "2026-12-12T18:00:00+01:00",
+      "matchday": 15,
+      "opponent": "sassuolo"
     },
-    "played": 13,
-    "points": 10,
+    "played": 14,
+    "points": 13,
     "position": 15
   },
   "milan": {
@@ -470,31 +473,34 @@
     "form": [
       "L",
       "L",
-      "L",
       "W",
-      "L"
+      "L",
+      "W"
     ],
     "ga": 29,
-    "gf": 20,
+    "gf": 22,
     "home": {
       "ga": 9,
-      "gf": 12,
-      "played": 6
+      "gf": 14,
+      "played": 7
     },
     "key": "monza",
     "name": "Monza",
     "next": {
       "h2h": [
-        "D",
+        "W",
+        "L",
+        "L",
+        "L",
         "L"
       ],
-      "home": true,
-      "kickoff": "2026-12-05T15:00:00+01:00",
-      "matchday": 14,
-      "opponent": "como"
+      "home": false,
+      "kickoff": "2026-12-14T20:45:00+01:00",
+      "matchday": 15,
+      "opponent": "juventus"
     },
-    "played": 13,
-    "points": 10,
+    "played": 14,
+    "points": 13,
     "position": 14
   },
   "napoli": {
@@ -504,35 +510,35 @@
       "played": 7
     },
     "form": [
-      "W",
       "L",
       "D",
       "W",
-      "D"
+      "D",
+      "L"
     ],
-    "ga": 14,
+    "ga": 15,
     "gf": 19,
     "home": {
-      "ga": 6,
+      "ga": 7,
       "gf": 10,
-      "played": 6
+      "played": 7
     },
     "key": "napoli",
     "name": "Napoli",
     "next": {
       "h2h": [
-        "D",
+        "L",
         "W",
         "W",
-        "W",
+        "L",
         "W"
       ],
       "home": true,
-      "kickoff": "2026-12-05T20:45:00+01:00",
-      "matchday": 14,
-      "opponent": "lecce"
+      "kickoff": "2026-12-13T20:45:00+01:00",
+      "matchday": 15,
+      "opponent": "milan"
     },
-    "played": 13,
+    "played": 14,
     "points": 19,
     "position": 9
   },
