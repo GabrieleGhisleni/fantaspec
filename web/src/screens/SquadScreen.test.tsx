@@ -18,7 +18,8 @@ const rowNames = () => screen.getAllByRole("listitem").map(li => li.querySelecto
 
 test("groups by role with Italian headers", () => {
   render(<SquadScreen {...props} />);
-  expect(screen.getAllByRole("heading").map(h => h.textContent)).toEqual(["Portieri", "Difensori", "Centrocampisti", "Attaccanti"]);
+  expect(screen.getByRole("heading", { level: 1, name: "Analisi della rosa" })).toBeInTheDocument();
+  expect(screen.getAllByRole("heading", { level: 2 }).map(h => h.textContent)).toEqual(["Portieri", "Difensori", "Centrocampisti", "Attaccanti"]);
 });
 
 test("D chip + Avversario favorevole sort puts the defender facing the weakest attack first", async () => {
@@ -99,7 +100,7 @@ test("role chips filter the rows", async () => {
   render(<SquadScreen {...props} />);
   await user.click(screen.getByRole("button", { name: "D" }));
   expect(rowNames()).toEqual(["Bastoni", "Di Lorenzo", "Dimarco"]);
-  expect(screen.getAllByRole("heading").map(h => h.textContent)).toEqual(["Difensori"]);
+  expect(screen.getAllByRole("heading", { level: 2 }).map(h => h.textContent)).toEqual(["Difensori"]);
   expect(screen.getByRole("button", { name: "D" })).toHaveAttribute("aria-pressed", "true");
   await user.click(screen.getByRole("button", { name: "Tutti" }));
   expect(rowNames()).toHaveLength(fullSquad.players.length);
@@ -109,7 +110,7 @@ test("Titolarità: highest start chance first, unknown last, one list without ro
   render(<SquadScreen {...props} />);
   await user.selectOptions(screen.getByLabelText("Ordina"), "Titolarità");
   expect(rowNames()).toEqual(["Meret", "Di Lorenzo", "Bastoni", "Bernardeschi", "Dimarco", "Panchinaro", "Kean", "Senzapartita", "Partito"]);
-  expect(screen.queryAllByRole("heading")).toHaveLength(0);
+  expect(screen.queryAllByRole("heading", { level: 2 })).toHaveLength(0);
 });
 
 test("FV mediana: highest median first, never voted last", async () => {
@@ -131,7 +132,7 @@ test("a squad player missing from the data keeps the stored name", () => {
   const squad = { ...fullSquad, players: [...fullSquad.players, { id: 123456, name: "Sparito" }] };
   render(<SquadScreen {...props} squads={[squad]} selectedId={squad.id} />);
   expect(within(row("Sparito")).getByText("non più in Serie A")).toBeInTheDocument();
-  expect(screen.getAllByRole("heading")).toHaveLength(4);
+  expect(screen.getAllByRole("heading", { level: 2 })).toHaveLength(4);
 });
 
 test("a player whose data breaks the row shows a fallback line and the rest still renders", async () => {

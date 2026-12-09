@@ -110,7 +110,10 @@ export default function App({ load = loadData }: Props) {
   return (
     <>
       <nav className="topbar">
-        <a href="#/" className="brand">fantaspec</a>
+        <a href="#/" className="brand">
+          <img src={`${import.meta.env.BASE_URL}fantaspec-icon.png`} alt="" width={28} height={28} />
+          fantaspec
+        </a>
         <span className="nav-links">
           <a href="#/rose">Rose</a>
           <a href="#/info">Info</a>

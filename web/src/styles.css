@@ -93,6 +93,7 @@ a {
 }
 
 .topbar .brand {
+  gap: 8px;
   color: var(--fg);
   letter-spacing: 0.02em;
 }

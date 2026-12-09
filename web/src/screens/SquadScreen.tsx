@@ -75,6 +75,7 @@ export function SquadScreen({ data, squads, selectedId, onSelect }: Props) {
   return (
     <div className="squad-screen">
       <header className="squad-header">
+        <h1 className="page-title">Analisi della rosa</h1>
         <div className="controls">
           <select className="squad-select" aria-label="Rosa" value={squad.id} onChange={e => onSelect(e.target.value)}>
             {squads.map(s => <option key={s.id} value={s.id}>{s.name}</option>)}
