@@ -100,16 +100,15 @@
     "name": "Cagliari",
     "next": {
       "h2h": [
-        "L",
-        "L",
-        "L",
         "D",
+        "D",
+        "L",
         "W"
       ],
-      "home": false,
-      "kickoff": "2026-12-07T20:45:00+01:00",
-      "matchday": 14,
-      "opponent": "fiorentina"
+      "home": true,
+      "kickoff": "2026-12-12T15:00:00+01:00",
+      "matchday": 15,
+      "opponent": "venezia"
     },
     "played": 13,
     "points": 16,
@@ -177,16 +176,16 @@
     "name": "Fiorentina",
     "next": {
       "h2h": [
-        "W",
-        "W",
-        "W",
         "D",
-        "L"
+        "D",
+        "D",
+        "L",
+        "D"
       ],
-      "home": true,
-      "kickoff": "2026-12-07T20:45:00+01:00",
-      "matchday": 14,
-      "opponent": "cagliari"
+      "home": false,
+      "kickoff": "2026-12-13T18:00:00+01:00",
+      "matchday": 15,
+      "opponent": "parma"
     },
     "played": 13,
     "points": 9,
@@ -645,12 +644,15 @@
     "next": {
       "h2h": [
         "W",
-        "W"
+        "D",
+        "L",
+        "D",
+        "L"
       ],
       "home": false,
-      "kickoff": "2026-12-07T18:30:00+01:00",
-      "matchday": 14,
-      "opponent": "venezia"
+      "kickoff": "2026-12-12T18:00:00+01:00",
+      "matchday": 15,
+      "opponent": "lecce"
     },
     "played": 13,
     "points": 9,
@@ -757,13 +759,15 @@
     "name": "Venezia",
     "next": {
       "h2h": [
-        "L",
+        "D",
+        "D",
+        "W",
         "L"
       ],
-      "home": true,
-      "kickoff": "2026-12-07T18:30:00+01:00",
-      "matchday": 14,
-      "opponent": "sassuolo"
+      "home": false,
+      "kickoff": "2026-12-12T15:00:00+01:00",
+      "matchday": 15,
+      "opponent": "cagliari"
     },
     "played": 13,
     "points": 7,
