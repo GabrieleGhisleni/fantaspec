@@ -35,15 +35,15 @@
     "last5": {
       "a": 0,
       "fv": [
-        7.0,
         null,
         6.0,
         4.5,
+        null,
         null
       ],
       "g": 0,
       "gs": 0,
-      "played": 3
+      "played": 2
     },
     "name": "Zielinski",
     "role": "C",
@@ -56,10 +56,10 @@
       "medV": 6.5,
       "pres": 12
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "injured",
-      "text": "Il polacco il 9 dicembre in Champions League a Dortmund ha ravvisato un nuovo fastidio al piede, ora a rischio la sua convocazione anche per sabato a Lecce. Da valutare."
+      "text": "Il polacco il 9 dicembre in Champions League a Dortmund ha ravvisato un nuovo fastidio al piede, tornerà convocabile in campionato dalla fine di dicembre."
     }
   },
   "158": {
@@ -119,7 +119,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": 60,
+    "startPct": 50,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -185,7 +185,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": 55,
+    "startPct": 60,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -197,13 +197,13 @@
     "last5": {
       "a": 1,
       "fv": [
-        6.5,
         null,
         7.0,
         5.0,
-        11.0
+        11.0,
+        14.0
       ],
-      "g": 1,
+      "g": 3,
       "gs": 0,
       "played": 4
     },
@@ -212,17 +212,14 @@
     "season": {
       "a": 3,
       "cs": null,
-      "g": 2,
+      "g": 4,
       "gs": 0,
-      "medFV": 6.0,
-      "medV": 6.0,
-      "pres": 13
+      "medFV": 6.25,
+      "medV": 6.25,
+      "pres": 14
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "1871": {
     "club": "cagliari",
@@ -281,7 +278,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 1,
+    "startPct": null,
     "status": null
   },
   "1930": {
@@ -380,11 +377,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        5.5,
         6.0,
         5.5,
         6.0,
-        null
+        null,
+        6.0
       ],
       "g": 0,
       "gs": 0,
@@ -399,9 +396,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 10
+      "pres": 11
     },
-    "startPct": 55,
+    "startPct": null,
     "status": null
   },
   "2061": {
@@ -566,11 +563,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        7.0,
         null,
         null,
         null,
-        null
+        null,
+        6.0
       ],
       "g": 0,
       "gs": 0,
@@ -585,9 +582,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 10
+      "pres": 11
     },
-    "startPct": 70,
+    "startPct": null,
     "status": null
   },
   "2127": {
@@ -626,14 +623,14 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         3.0,
         null,
         10.5,
-        4.5
+        4.5,
+        0.5
       ],
       "g": 0,
-      "gs": 5,
+      "gs": 9,
       "played": 4
     },
     "name": "Falcone",
@@ -642,12 +639,12 @@
       "a": 0,
       "cs": 3,
       "g": 0,
-      "gs": 26,
+      "gs": 31,
       "medFV": 4.0,
       "medV": 6.0,
-      "pres": 14
+      "pres": 15
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "2137": {
@@ -677,7 +674,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": 55,
+    "startPct": 60,
     "status": null
   },
   "2155": {
@@ -737,10 +734,10 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": 50,
+    "startPct": 0,
     "status": {
-      "kind": "doubtful",
-      "text": ""
+      "kind": "injured",
+      "text": "Il centrocampista offensivo dei rossoblù il 15 dicembre in Coppa Italia ha rimediato una forte contusione all'emitorace sinistro e salterà la trasferta di domenica contro la Fiorentina in campionato. Da valutare in vista della 17a giornata."
     }
   },
   "2169": {
@@ -863,7 +860,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": 15,
+    "startPct": null,
     "status": null
   },
   "219": {
@@ -902,7 +899,7 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
+        null,
         null,
         null,
         null,
@@ -910,7 +907,7 @@
       ],
       "g": 0,
       "gs": 0,
-      "played": 1
+      "played": 0
     },
     "name": "Calhanoglu",
     "role": "C",
@@ -923,10 +920,10 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "injured",
-      "text": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla seconda metà di dicembre."
+      "text": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla fine di dicembre."
     }
   },
   "22": {
@@ -965,11 +962,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         null,
         null,
-        null
+        null,
+        5.5
       ],
       "g": 0,
       "gs": 0,
@@ -984,9 +981,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 3
+      "pres": 4
     },
-    "startPct": 35,
+    "startPct": null,
     "status": null
   },
   "2296": {
@@ -1019,7 +1016,7 @@
     "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Rischio operazione, tempi di recupero da valutare (senza operazione potrebbe rivedersi dalla metà di gennaio)."
+      "text": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Rischio operazione, tempi di recupero da valutare (senza operazione potrebbe rivedersi dalla prima metà di gennaio)."
     }
   },
   "2297": {
@@ -1112,7 +1109,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "2404": {
@@ -1182,10 +1179,10 @@
       "a": 0,
       "fv": [
         null,
-        null,
         6.0,
         4.5,
-        5.0
+        5.0,
+        null
       ],
       "g": 0,
       "gs": 0,
@@ -1202,7 +1199,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": 35,
+    "startPct": null,
     "status": null
   },
   "2517": {
@@ -1232,7 +1229,7 @@
       "medV": 6.5,
       "pres": 13
     },
-    "startPct": 50,
+    "startPct": 30,
     "status": null
   },
   "252": {
@@ -1361,10 +1358,10 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         null,
         null,
+        5.5,
         5.5
       ],
       "g": 0,
@@ -1379,10 +1376,10 @@
       "g": 0,
       "gs": 0,
       "medFV": 5.5,
-      "medV": 6.0,
-      "pres": 7
+      "medV": 5.75,
+      "pres": 8
     },
-    "startPct": 85,
+    "startPct": null,
     "status": null
   },
   "2531": {
@@ -1419,13 +1416,13 @@
     "club": "inter",
     "id": 254,
     "last5": {
-      "a": 1,
+      "a": 3,
       "fv": [
-        6.5,
         null,
         6.5,
         7.0,
-        5.5
+        5.5,
+        9.5
       ],
       "g": 0,
       "gs": 0,
@@ -1434,15 +1431,15 @@
     "name": "Dimarco",
     "role": "D",
     "season": {
-      "a": 2,
+      "a": 4,
       "cs": 5,
       "g": 0,
       "gs": 0,
-      "medFV": 6.0,
+      "medFV": 6.25,
       "medV": 6.0,
-      "pres": 13
+      "pres": 14
     },
-    "startPct": 80,
+    "startPct": null,
     "status": null
   },
   "256": {
@@ -1628,7 +1625,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 25,
+    "startPct": null,
     "status": null
   },
   "2741": {
@@ -1665,30 +1662,30 @@
     "club": "inter",
     "id": 2764,
     "last5": {
-      "a": 1,
+      "a": 2,
       "fv": [
-        null,
         null,
         10.5,
         7.0,
-        13.5
+        13.5,
+        7.5
       ],
       "g": 3,
       "gs": 0,
-      "played": 3
+      "played": 4
     },
     "name": "Martinez L.",
     "role": "A",
     "season": {
-      "a": 1,
+      "a": 2,
       "cs": null,
       "g": 7,
       "gs": 0,
-      "medFV": 8.75,
-      "medV": 6.75,
-      "pres": 8
+      "medFV": 7.5,
+      "medV": 6.5,
+      "pres": 9
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "2765": {
@@ -1821,14 +1818,14 @@
       "a": 0,
       "fv": [
         null,
-        null,
         7.0,
         2.0,
-        null
+        null,
+        6.0
       ],
       "g": 0,
-      "gs": 4,
-      "played": 2
+      "gs": 5,
+      "played": 3
     },
     "name": "Provedel",
     "role": "P",
@@ -1836,16 +1833,13 @@
       "a": 0,
       "cs": 2,
       "g": 0,
-      "gs": 5,
-      "medFV": 5.75,
-      "medV": 6.5,
-      "pres": 4
+      "gs": 6,
+      "medFV": 6.0,
+      "medV": 7.0,
+      "pres": 5
     },
-    "startPct": 45,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "2815": {
     "club": "milan",
@@ -1907,7 +1901,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": 90,
+    "startPct": 80,
     "status": null
   },
   "283": {
@@ -2004,13 +1998,13 @@
     "club": "lazio",
     "id": 2848,
     "last5": {
-      "a": 0,
+      "a": 1,
       "fv": [
-        10.0,
         10.0,
         6.5,
         6.0,
-        6.5
+        6.5,
+        11.0
       ],
       "g": 2,
       "gs": 0,
@@ -2019,15 +2013,15 @@
     "name": "Frattesi",
     "role": "C",
     "season": {
-      "a": 0,
+      "a": 1,
       "cs": null,
-      "g": 5,
+      "g": 6,
       "gs": 0,
-      "medFV": 6.0,
-      "medV": 6.0,
-      "pres": 15
+      "medFV": 6.25,
+      "medV": 6.25,
+      "pres": 16
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "2857": {
@@ -2177,7 +2171,7 @@
       "medV": 6.25,
       "pres": 10
     },
-    "startPct": 60,
+    "startPct": 55,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -2240,7 +2234,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "333": {
@@ -2270,7 +2264,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 35,
+    "startPct": null,
     "status": null
   },
   "383": {
@@ -2402,11 +2396,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         6.5,
         4.0,
-        5.5
+        5.5,
+        6.5
       ],
       "g": 0,
       "gs": 0,
@@ -2421,9 +2415,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 13
+      "pres": 14
     },
-    "startPct": 80,
+    "startPct": null,
     "status": null
   },
   "4177": {
@@ -2435,12 +2429,12 @@
         null,
         null,
         null,
-        null,
-        5.5
+        5.5,
+        6.5
       ],
       "g": 0,
       "gs": 0,
-      "played": 1
+      "played": 2
     },
     "name": "Pavard",
     "role": "D",
@@ -2449,11 +2443,11 @@
       "cs": 2,
       "g": 0,
       "gs": 0,
-      "medFV": 5.75,
-      "medV": 5.75,
-      "pres": 4
+      "medFV": 6.0,
+      "medV": 6.0,
+      "pres": 5
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "4179": {
@@ -2516,7 +2510,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 20,
+    "startPct": 0,
     "status": null
   },
   "4199": {
@@ -2546,11 +2540,8 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": 0,
-    "status": {
-      "kind": "injured",
-      "text": "il centrocampista in recupero da una lesione muscolare al flessore ravvisato sul finire del match di Udine (25 ottobre). Recuperabile dalla seconda metà di dicembre, ma da valutare la convocazione già sabato contro il Como."
-    }
+    "startPct": 30,
+    "status": null
   },
   "4210": {
     "club": "cagliari",
@@ -2579,11 +2570,8 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": 0,
-    "status": {
-      "kind": "injured",
-      "text": "il colombiano condizionato da una lesione di basso grado al quadricipite femorale; rientro dalla seconda metà di dicembre, ma da valutare la convocazione già per domenica a Torino."
-    }
+    "startPct": 40,
+    "status": null
   },
   "4220": {
     "club": "napoli",
@@ -2612,8 +2600,11 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": 70,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4236": {
     "club": "sassuolo",
@@ -2703,7 +2694,10 @@
       "pres": 9
     },
     "startPct": 40,
-    "status": null
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4287": {
     "club": "napoli",
@@ -2732,7 +2726,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": 55,
+    "startPct": 60,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -2951,7 +2945,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": 40,
+    "startPct": 30,
     "status": null
   },
   "4374": {
@@ -2995,8 +2989,8 @@
       "fv": [
         null,
         null,
-        null,
         5.5,
+        null,
         null
       ],
       "g": 0,
@@ -3014,7 +3008,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": 55,
+    "startPct": null,
     "status": null
   },
   "4378": {
@@ -3246,27 +3240,27 @@
       "a": 0,
       "fv": [
         null,
-        null,
         6.0,
         null,
-        6.0
+        6.0,
+        14.0
       ],
-      "g": 0,
+      "g": 2,
       "gs": 0,
-      "played": 2
+      "played": 3
     },
     "name": "Rovella",
     "role": "C",
     "season": {
       "a": 0,
       "cs": null,
-      "g": 0,
+      "g": 2,
       "gs": 0,
       "medFV": 6.0,
-      "medV": 6.25,
-      "pres": 4
+      "medV": 6.5,
+      "pres": 5
     },
-    "startPct": 50,
+    "startPct": null,
     "status": null
   },
   "4461": {
@@ -3359,11 +3353,8 @@
       "medV": 5.5,
       "pres": 12
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": 35,
+    "status": null
   },
   "4468": {
     "club": "lecce",
@@ -3392,7 +3383,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 5,
+    "startPct": null,
     "status": null
   },
   "4479": {
@@ -3461,11 +3452,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         5.0,
         null,
         6.0,
-        6.0
+        6.0,
+        5.5
       ],
       "g": 0,
       "gs": 0,
@@ -3478,11 +3469,11 @@
       "cs": 3,
       "g": 0,
       "gs": 0,
-      "medFV": 6.0,
-      "medV": 6.0,
-      "pres": 13
+      "medFV": 5.75,
+      "medV": 5.75,
+      "pres": 14
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "4510": {
@@ -3572,7 +3563,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "4657": {
@@ -3758,7 +3749,7 @@
       "medV": 6.5,
       "pres": 12
     },
-    "startPct": 55,
+    "startPct": 60,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -3884,8 +3875,11 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": 90,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4817": {
     "club": "lazio",
@@ -3893,15 +3887,15 @@
     "last5": {
       "a": 0,
       "fv": [
-        2.5,
         6.0,
         6.0,
         5.0,
+        null,
         null
       ],
       "g": 0,
       "gs": 0,
-      "played": 4
+      "played": 3
     },
     "name": "Pedraza",
     "role": "D",
@@ -3914,7 +3908,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": 60,
+    "startPct": null,
     "status": null
   },
   "4845": {
@@ -4076,11 +4070,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        10.5,
         null,
         13.5,
         9.5,
-        null
+        null,
+        10.0
       ],
       "g": 4,
       "gs": 0,
@@ -4091,17 +4085,14 @@
     "season": {
       "a": 2,
       "cs": null,
-      "g": 9,
+      "g": 10,
       "gs": 0,
-      "medFV": 9.75,
+      "medFV": 10.0,
       "medV": 7.0,
-      "pres": 12
+      "pres": 13
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "4887": {
     "club": "atalanta",
@@ -4224,7 +4215,10 @@
       "pres": 11
     },
     "startPct": 55,
-    "status": null
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4923": {
     "club": "genoa",
@@ -4286,8 +4280,11 @@
       "medV": 5.5,
       "pres": 13
     },
-    "startPct": 80,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4929": {
     "club": "cagliari",
@@ -4370,7 +4367,7 @@
       "medV": 5.75,
       "pres": 10
     },
-    "startPct": 80,
+    "startPct": 75,
     "status": null
   },
   "4952": {
@@ -4379,15 +4376,15 @@
     "last5": {
       "a": 0,
       "fv": [
-        5.0,
         null,
         6.0,
         6.0,
-        10.5
+        10.5,
+        null
       ],
       "g": 1,
       "gs": 0,
-      "played": 4
+      "played": 3
     },
     "name": "Monterisi",
     "role": "D",
@@ -4400,7 +4397,7 @@
       "medV": 6.25,
       "pres": 12
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "suspended",
       "text": "squalificato nella 16a giornata di campionato"
@@ -4649,7 +4646,7 @@
       "medV": 5.5,
       "pres": 5
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "injured",
       "text": "il regista dei salentini KO l'11 ottobre in casa contro il Bologna vittima di una lesione miotendinea del retto femorale sinistro con lesione parziale del tendine, rientro da aprile."
@@ -4722,12 +4719,12 @@
       "a": 0,
       "fv": [
         5.5,
-        5.5,
         null,
         10.0,
-        5.0
+        5.0,
+        9.5
       ],
-      "g": 1,
+      "g": 2,
       "gs": 0,
       "played": 4
     },
@@ -4736,13 +4733,13 @@
     "season": {
       "a": 0,
       "cs": null,
-      "g": 1,
+      "g": 2,
       "gs": 0,
       "medFV": 5.5,
       "medV": 5.5,
-      "pres": 9
+      "pres": 10
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "5036": {
@@ -4784,15 +4781,15 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         null,
         null,
-        2.5
+        2.5,
+        null
       ],
       "g": 0,
       "gs": 3,
-      "played": 2
+      "played": 1
     },
     "name": "Martinez Jo.",
     "role": "P",
@@ -4805,11 +4802,8 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": 55,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "5119": {
     "club": "atalanta",
@@ -4868,11 +4862,8 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": 80,
+    "status": null
   },
   "5172": {
     "club": "inter",
@@ -4881,14 +4872,14 @@
       "a": 1,
       "fv": [
         null,
-        null,
         6.5,
         7.0,
-        5.5
+        5.5,
+        6.0
       ],
       "g": 0,
       "gs": 0,
-      "played": 3
+      "played": 4
     },
     "name": "Jones C.",
     "role": "C",
@@ -4899,13 +4890,10 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 7
+      "pres": 8
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "526": {
     "club": "venezia",
@@ -5074,8 +5062,8 @@
       "fv": [
         null,
         null,
-        null,
         10.0,
+        null,
         null
       ],
       "g": 1,
@@ -5093,7 +5081,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": 60,
+    "startPct": null,
     "status": null
   },
   "5307": {
@@ -5312,7 +5300,7 @@
       "medV": 5.0,
       "pres": 13
     },
-    "startPct": 90,
+    "startPct": 85,
     "status": null
   },
   "5399": {
@@ -5405,7 +5393,7 @@
       "medV": 6.5,
       "pres": 1
     },
-    "startPct": 25,
+    "startPct": null,
     "status": null
   },
   "5427": {
@@ -5476,30 +5464,27 @@
       "fv": [
         null,
         null,
-        null,
         5.5,
-        6.0
+        6.0,
+        9.5
       ],
-      "g": 0,
+      "g": 1,
       "gs": 0,
-      "played": 2
+      "played": 3
     },
     "name": "Raimondo",
     "role": "A",
     "season": {
       "a": 0,
       "cs": null,
-      "g": 8,
+      "g": 9,
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 12
+      "pres": 13
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "5449": {
     "club": "fiorentina",
@@ -5574,10 +5559,10 @@
       "a": 0,
       "fv": [
         5.5,
-        5.5,
         null,
         6.5,
-        6.0
+        6.0,
+        5.5
       ],
       "g": 0,
       "gs": 0,
@@ -5592,9 +5577,9 @@
       "gs": 0,
       "medFV": 5.5,
       "medV": 6.0,
-      "pres": 14
+      "pres": 15
     },
-    "startPct": 80,
+    "startPct": null,
     "status": null
   },
   "5462": {
@@ -5717,7 +5702,7 @@
       "medV": 6.5,
       "pres": 9
     },
-    "startPct": 90,
+    "startPct": 80,
     "status": null
   },
   "5500": {
@@ -5726,15 +5711,15 @@
     "last5": {
       "a": 1,
       "fv": [
-        null,
         7.0,
         null,
         null,
-        6.5
+        6.5,
+        6.0
       ],
       "g": 0,
       "gs": 0,
-      "played": 2
+      "played": 3
     },
     "name": "Cancellieri",
     "role": "C",
@@ -5743,11 +5728,11 @@
       "cs": null,
       "g": 1,
       "gs": 0,
-      "medFV": 6.25,
+      "medFV": 6.0,
       "medV": 6.0,
-      "pres": 8
+      "pres": 9
     },
-    "startPct": 60,
+    "startPct": null,
     "status": null
   },
   "5504": {
@@ -5756,11 +5741,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.5,
         6.0,
         null,
         6.5,
-        6.0
+        6.0,
+        5.0
       ],
       "g": 0,
       "gs": 0,
@@ -5775,9 +5760,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 11
+      "pres": 12
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "5507": {
@@ -6240,13 +6225,13 @@
     "club": "lazio",
     "id": 5620,
     "last5": {
-      "a": 0,
+      "a": 1,
       "fv": [
+        null,
+        null,
+        null,
         6.5,
-        null,
-        null,
-        null,
-        6.5
+        7.5
       ],
       "g": 0,
       "gs": 0,
@@ -6255,15 +6240,15 @@
     "name": "Tavares N.",
     "role": "D",
     "season": {
-      "a": 3,
+      "a": 4,
       "cs": 3,
       "g": 1,
       "gs": 0,
       "medFV": 6.5,
       "medV": 6.5,
-      "pres": 11
+      "pres": 12
     },
-    "startPct": 80,
+    "startPct": null,
     "status": {
       "kind": "warned",
       "text": ""
@@ -6362,7 +6347,7 @@
       "medV": 6.0,
       "pres": 2
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "5674": {
@@ -6425,7 +6410,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": 75,
+    "startPct": 80,
     "status": null
   },
   "5678": {
@@ -6488,7 +6473,7 @@
       "medV": 5.25,
       "pres": 6
     },
-    "startPct": 40,
+    "startPct": 50,
     "status": null
   },
   "5685": {
@@ -6737,7 +6722,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "5734": {
@@ -6857,7 +6842,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 20,
+    "startPct": 15,
     "status": null
   },
   "5750": {
@@ -6887,10 +6872,10 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": 0,
+    "startPct": 20,
     "status": {
-      "kind": "injured",
-      "text": "Il difensore alle prese con una sindrome da ipotensione liquorale, trattata l'1 dicembre mediante una procedura terapeutica mininvasiva (blood patch epidurale), con progressivo miglioramento del quadro clinico. Assente nel prossimo turno di campionato, ipotizziamo un suo rientro solamente dalla sosta natalizia."
+      "kind": "warned",
+      "text": ""
     }
   },
   "5751": {
@@ -6930,14 +6915,14 @@
       "a": 0,
       "fv": [
         null,
-        null,
         6.0,
         4.5,
-        5.5
+        5.5,
+        3.5
       ],
       "g": 0,
       "gs": 0,
-      "played": 3
+      "played": 4
     },
     "name": "Cittadini",
     "role": "D",
@@ -6947,10 +6932,10 @@
       "g": 0,
       "gs": 0,
       "medFV": 5.5,
-      "medV": 6.0,
-      "pres": 11
+      "medV": 5.75,
+      "pres": 12
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "5761": {
@@ -7053,8 +7038,8 @@
       "a": 0,
       "fv": [
         null,
-        null,
         6.0,
+        null,
         null,
         null
       ],
@@ -7073,7 +7058,7 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": 55,
+    "startPct": null,
     "status": null
   },
   "5812": {
@@ -7193,7 +7178,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": 30,
+    "startPct": 40,
     "status": null
   },
   "5831": {
@@ -7571,15 +7556,15 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.5,
         null,
         6.0,
         5.0,
+        null,
         null
       ],
       "g": 0,
       "gs": 0,
-      "played": 3
+      "played": 2
     },
     "name": "Carlos Augusto",
     "role": "D",
@@ -7592,10 +7577,10 @@
       "medV": 6.5,
       "pres": 11
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "injured",
-      "text": "il difensore ai box per un lieve risentimento al soleo della gamba destra, recuperabile dalla fine di dicembre."
+      "text": "il difensore ai box per un lieve risentimento al soleo della gamba destra, recuperabile dall'inizio di gennaio."
     }
   },
   "5878": {
@@ -7778,7 +7763,7 @@
       "medV": 5.5,
       "pres": 1
     },
-    "startPct": 30,
+    "startPct": 40,
     "status": null
   },
   "5946": {
@@ -7845,13 +7830,13 @@
     "club": "inter",
     "id": 5982,
     "last5": {
-      "a": 1,
+      "a": 0,
       "fv": [
-        7.5,
         null,
         null,
         5.0,
-        5.0
+        5.0,
+        6.0
       ],
       "g": 0,
       "gs": 0,
@@ -7866,9 +7851,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 5
+      "pres": 6
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "5994": {
@@ -7935,13 +7920,13 @@
     "club": "frosinone",
     "id": 5998,
     "last5": {
-      "a": 2,
+      "a": 3,
       "fv": [
-        5.5,
         null,
         7.5,
         12.0,
-        6.5
+        6.5,
+        7.0
       ],
       "g": 1,
       "gs": 0,
@@ -7950,19 +7935,16 @@
     "name": "Zerbin",
     "role": "C",
     "season": {
-      "a": 2,
+      "a": 3,
       "cs": null,
       "g": 1,
       "gs": 0,
-      "medFV": 6.25,
-      "medV": 6.25,
-      "pres": 8
+      "medFV": 6.5,
+      "medV": 6.0,
+      "pres": 9
     },
-    "startPct": 55,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "6005": {
     "club": "torino",
@@ -8035,8 +8017,8 @@
       "fv": [
         null,
         null,
-        null,
         5.5,
+        null,
         null
       ],
       "g": 0,
@@ -8054,7 +8036,7 @@
       "medV": 5.5,
       "pres": 1
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "injured",
       "text": "il centrocampista KO a Napoli il 6 dicembre vittima di una lesione di primo grado del terzo inferiore del retto femorale della gamba destra. Assente nel prossimo turno di campionato, rientro dall'inizio di gennaio."
@@ -8609,8 +8591,11 @@
       "medV": 5.5,
       "pres": 13
     },
-    "startPct": 80,
-    "status": null
+    "startPct": 65,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6189": {
     "club": "sassuolo",
@@ -8679,10 +8664,10 @@
       "a": 0,
       "fv": [
         6.5,
-        6.5,
         6.0,
         6.5,
-        7.0
+        7.0,
+        7.5
       ],
       "g": 0,
       "gs": 0,
@@ -8697,9 +8682,9 @@
       "gs": 0,
       "medFV": 6.5,
       "medV": 6.5,
-      "pres": 14
+      "pres": 15
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "6202": {
@@ -8741,11 +8726,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        5.0,
         null,
         6.0,
         null,
-        null
+        null,
+        5.5
       ],
       "g": 0,
       "gs": 0,
@@ -8758,15 +8743,12 @@
       "cs": null,
       "g": 3,
       "gs": 0,
-      "medFV": 7.5,
+      "medFV": 7.0,
       "medV": 7.0,
-      "pres": 12
+      "pres": 13
     },
-    "startPct": 55,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "6206": {
     "club": "parma",
@@ -8891,7 +8873,7 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": 50,
+    "startPct": 55,
     "status": null
   },
   "6217": {
@@ -8901,14 +8883,14 @@
       "a": 0,
       "fv": [
         null,
-        null,
         6.5,
         null,
-        null
+        null,
+        5.5
       ],
       "g": 0,
       "gs": 0,
-      "played": 1
+      "played": 2
     },
     "name": "Bisseck",
     "role": "D",
@@ -8919,9 +8901,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 10
+      "pres": 11
     },
-    "startPct": 25,
+    "startPct": null,
     "status": null
   },
   "6218": {
@@ -9014,7 +8996,7 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": 35,
+    "startPct": 50,
     "status": null
   },
   "6229": {
@@ -9044,7 +9026,7 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": 55,
+    "startPct": 60,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -9056,11 +9038,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        5.5,
         null,
         7.0,
         9.5,
-        6.5
+        6.5,
+        5.0
       ],
       "g": 1,
       "gs": 0,
@@ -9075,9 +9057,9 @@
       "gs": 0,
       "medFV": 6.5,
       "medV": 6.5,
-      "pres": 13
+      "pres": 14
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "6241": {
@@ -9107,7 +9089,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "6243": {
@@ -9327,10 +9309,10 @@
       "a": 2,
       "fv": [
         null,
-        null,
         8.0,
         7.5,
-        5.5
+        5.5,
+        null
       ],
       "g": 0,
       "gs": 0,
@@ -9347,10 +9329,10 @@
       "medV": 6.25,
       "pres": 12
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "injured",
-      "text": "l'esterno dei nerazzurri costretto al cambio contro il Torino il 13 dicembre per un guaio muscolare alla gamba che andrà valutato; verso il forfait sabato a Lecce."
+      "text": "l'esterno dei nerazzurri costretto al cambio contro il Torino il 13 dicembre per un fastidio muscolare alla gamba chelo esclude venerdì sera contro il Lecce. Recuperabile dalla 17a giornata di campionato."
     }
   },
   "6294": {
@@ -9389,11 +9371,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         6.5,
         null,
         6.0,
-        4.5
+        4.5,
+        6.0
       ],
       "g": 0,
       "gs": 0,
@@ -9408,13 +9390,10 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 8
+      "pres": 9
     },
-    "startPct": 55,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "632": {
     "club": "lazio",
@@ -9423,27 +9402,27 @@
       "a": 2,
       "fv": [
         null,
-        null,
         9.0,
         10.0,
-        10.0
+        10.0,
+        9.0
       ],
-      "g": 2,
+      "g": 3,
       "gs": 0,
-      "played": 3
+      "played": 4
     },
     "name": "Zaccagni",
     "role": "C",
     "season": {
       "a": 7,
       "cs": null,
-      "g": 4,
+      "g": 5,
       "gs": 0,
-      "medFV": 7.0,
+      "medFV": 7.25,
       "medV": 6.5,
-      "pres": 13
+      "pres": 14
     },
-    "startPct": 75,
+    "startPct": null,
     "status": null
   },
   "6320": {
@@ -9452,11 +9431,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        null,
         6.5,
         6.5,
         6.0,
-        5.5
+        5.5,
+        null
       ],
       "g": 0,
       "gs": 0,
@@ -9473,11 +9452,8 @@
       "medV": 6.25,
       "pres": 8
     },
-    "startPct": 35,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "6344": {
     "club": "como",
@@ -9573,30 +9549,30 @@
     "club": "lazio",
     "id": 6398,
     "last5": {
-      "a": 2,
+      "a": 3,
       "fv": [
-        6.5,
         7.5,
         10.0,
         6.5,
-        8.0
+        8.0,
+        12.0
       ],
-      "g": 1,
+      "g": 2,
       "gs": 0,
       "played": 5
     },
     "name": "Isaksen",
     "role": "C",
     "season": {
-      "a": 3,
+      "a": 4,
       "cs": null,
-      "g": 5,
+      "g": 6,
       "gs": 0,
-      "medFV": 7.0,
+      "medFV": 7.5,
       "medV": 6.5,
-      "pres": 14
+      "pres": 15
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "6403": {
@@ -9636,14 +9612,14 @@
       "a": 0,
       "fv": [
         5.5,
-        5.5,
+        null,
         null,
         null,
         null
       ],
       "g": 0,
       "gs": 0,
-      "played": 2
+      "played": 1
     },
     "name": "Kaba",
     "role": "C",
@@ -9656,7 +9632,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": 55,
+    "startPct": null,
     "status": null
   },
   "6415": {
@@ -9665,14 +9641,14 @@
     "last5": {
       "a": 0,
       "fv": [
-        5.5,
         null,
         6.0,
         3.0,
-        4.0
+        4.0,
+        -1.0
       ],
       "g": 0,
-      "gs": 7,
+      "gs": 12,
       "played": 4
     },
     "name": "Palmisani",
@@ -9681,12 +9657,12 @@
       "a": 0,
       "cs": 4,
       "g": 0,
-      "gs": 21,
+      "gs": 27,
       "medFV": 5.5,
       "medV": 6.0,
-      "pres": 14
+      "pres": 15
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "6424": {
@@ -9776,11 +9752,8 @@
       "medV": 5.5,
       "pres": 1
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": 25,
+    "status": null
   },
   "6435": {
     "club": "atalanta",
@@ -9848,14 +9821,14 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         6.5,
         6.0,
         4.0,
-        5.5
+        5.5,
+        4.5
       ],
       "g": 0,
-      "gs": 5,
+      "gs": 6,
       "played": 5
     },
     "name": "Mandas",
@@ -9864,12 +9837,12 @@
       "a": 0,
       "cs": 5,
       "g": 0,
-      "gs": 13,
+      "gs": 15,
       "medFV": 5.5,
       "medV": 6.5,
-      "pres": 15
+      "pres": 16
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "6485": {
@@ -9977,12 +9950,12 @@
         null,
         null,
         null,
-        null,
-        5.5
+        5.5,
+        7.0
       ],
       "g": 0,
       "gs": 0,
-      "played": 1
+      "played": 2
     },
     "name": "Stankovic A.",
     "role": "C",
@@ -9991,15 +9964,12 @@
       "cs": null,
       "g": 0,
       "gs": 0,
-      "medFV": 5.5,
-      "medV": 5.5,
-      "pres": 3
+      "medFV": 5.75,
+      "medV": 5.75,
+      "pres": 4
     },
-    "startPct": 55,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "6506": {
     "club": "frosinone",
@@ -10010,8 +9980,8 @@
         null,
         null,
         null,
-        null,
-        6.0
+        6.0,
+        null
       ],
       "g": 0,
       "gs": 0,
@@ -10028,7 +9998,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": 40,
+    "startPct": null,
     "status": null
   },
   "6519": {
@@ -10088,7 +10058,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "6530": {
@@ -10097,11 +10067,11 @@
     "last5": {
       "a": 1,
       "fv": [
-        6.0,
         null,
         7.0,
         10.5,
-        11.5
+        11.5,
+        5.0
       ],
       "g": 2,
       "gs": 0,
@@ -10115,10 +10085,10 @@
       "g": 3,
       "gs": 0,
       "medFV": 7.0,
-      "medV": 6.75,
-      "pres": 12
+      "medV": 6.5,
+      "pres": 13
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "6531": {
@@ -10148,7 +10118,7 @@
       "medV": 5.75,
       "pres": 12
     },
-    "startPct": 90,
+    "startPct": 80,
     "status": null
   },
   "6534": {
@@ -10178,11 +10148,8 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": 55,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": 75,
+    "status": null
   },
   "6537": {
     "club": "monza",
@@ -10241,7 +10208,7 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "injured",
       "text": "l'ala offensiva dei salentini ferma ai box per la frattura composta del malleolo mediale della caviglia destra rimediata nella seconda metà di ottobre, poi operato a inizio novembre. Lungo stop, ipotizziamo un rientro in campo da gennaio."
@@ -10251,13 +10218,13 @@
     "club": "lazio",
     "id": 6556,
     "last5": {
-      "a": 2,
+      "a": 1,
       "fv": [
-        7.5,
         13.5,
         5.0,
         7.5,
-        10.0
+        10.0,
+        6.0
       ],
       "g": 3,
       "gs": 0,
@@ -10272,9 +10239,9 @@
       "gs": 0,
       "medFV": 7.5,
       "medV": 6.5,
-      "pres": 13
+      "pres": 14
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "6569": {
@@ -10491,30 +10458,30 @@
     "club": "lazio",
     "id": 6629,
     "last5": {
-      "a": 0,
+      "a": 1,
       "fv": [
-        6.0,
         null,
         6.0,
         4.5,
-        null
+        null,
+        12.0
       ],
-      "g": 0,
+      "g": 1,
       "gs": 0,
       "played": 3
     },
     "name": "Dele-Bashiru",
     "role": "C",
     "season": {
-      "a": 1,
+      "a": 2,
       "cs": null,
-      "g": 1,
+      "g": 2,
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 9
+      "pres": 10
     },
-    "startPct": 60,
+    "startPct": null,
     "status": null
   },
   "6631": {
@@ -10556,11 +10523,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        3.5,
         null,
         null,
         6.0,
-        null
+        null,
+        5.0
       ],
       "g": 0,
       "gs": 0,
@@ -10573,15 +10540,12 @@
       "cs": 3,
       "g": 1,
       "gs": 0,
-      "medFV": 4.75,
-      "medV": 5.25,
-      "pres": 8
+      "medFV": 5.0,
+      "medV": 5.0,
+      "pres": 9
     },
-    "startPct": 55,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "6638": {
     "club": "napoli",
@@ -10826,10 +10790,10 @@
       "medV": 5.5,
       "pres": 12
     },
-    "startPct": 0,
+    "startPct": 40,
     "status": {
-      "kind": "injured",
-      "text": "il difensore alle prese con un'infiammazione al ginocchio; forfait lunedì scorso contro la Juventus e ora da valutare in vista di domenica a Venezia nella 16a giornata di A."
+      "kind": "doubtful",
+      "text": ""
     }
   },
   "6660": {
@@ -10991,13 +10955,13 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         null,
         6.0,
-        6.0
+        6.0,
+        10.0
       ],
-      "g": 0,
+      "g": 1,
       "gs": 0,
       "played": 3
     },
@@ -11006,13 +10970,13 @@
     "season": {
       "a": 0,
       "cs": null,
-      "g": 2,
+      "g": 3,
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 9
+      "pres": 10
     },
-    "startPct": 55,
+    "startPct": null,
     "status": null
   },
   "6671": {
@@ -11135,8 +11099,11 @@
       "medV": 5.5,
       "pres": 4
     },
-    "startPct": 30,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "injured",
+      "text": "l'attaccante non al meglio per noie muscolari e non convocato per domenica a Firenze. Da valutare in vista della 17a giornata di campionato."
+    }
   },
   "6677": {
     "club": "sassuolo",
@@ -11198,7 +11165,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": 60,
+    "startPct": 55,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -11507,7 +11474,7 @@
       "medV": 5.5,
       "pres": 2
     },
-    "startPct": 20,
+    "startPct": 25,
     "status": null
   },
   "6813": {
@@ -11660,7 +11627,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": 40,
+    "startPct": 25,
     "status": null
   },
   "6826": {
@@ -11669,11 +11636,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.5,
         null,
         null,
         5.5,
-        null
+        null,
+        5.0
       ],
       "g": 0,
       "gs": 0,
@@ -11686,15 +11653,12 @@
       "cs": 1,
       "g": 0,
       "gs": 0,
-      "medFV": 6.0,
-      "medV": 6.0,
-      "pres": 3
+      "medFV": 5.75,
+      "medV": 5.75,
+      "pres": 4
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "6827": {
     "club": "fiorentina",
@@ -11723,11 +11687,8 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": 50,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": 40,
+    "status": null
   },
   "6831": {
     "club": "napoli",
@@ -11756,11 +11717,8 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": 0,
-    "status": {
-      "kind": "injured",
-      "text": "il brasiliano ai box per un guaio fisico. Assente domenica scorsa contro il Milan, proverà a esserci il 20 dicembre a Bergamo, altrimenti rientrerà tra i convocati da inizio gennaio."
-    }
+    "startPct": 25,
+    "status": null
   },
   "6833": {
     "club": "bologna",
@@ -11790,7 +11748,10 @@
       "pres": 4
     },
     "startPct": 60,
-    "status": null
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6844": {
     "club": "atalanta",
@@ -11942,7 +11903,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 25,
+    "startPct": null,
     "status": null
   },
   "6884": {
@@ -12098,7 +12059,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": 55,
+    "startPct": 40,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -12227,15 +12188,15 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         null,
         5.5,
+        null,
         null
       ],
       "g": 0,
       "gs": 0,
-      "played": 2
+      "played": 1
     },
     "name": "Hasa",
     "role": "C",
@@ -12248,7 +12209,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": 50,
+    "startPct": null,
     "status": null
   },
   "6904": {
@@ -12308,7 +12269,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": 65,
+    "startPct": 60,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -12351,14 +12312,14 @@
       "a": 1,
       "fv": [
         null,
-        null,
         8.0,
         6.0,
-        5.5
+        5.5,
+        4.0
       ],
       "g": 0,
       "gs": 0,
-      "played": 3
+      "played": 4
     },
     "name": "Masini",
     "role": "C",
@@ -12368,10 +12329,10 @@
       "g": 0,
       "gs": 0,
       "medFV": 6.0,
-      "medV": 6.25,
-      "pres": 12
+      "medV": 6.0,
+      "pres": 13
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "6925": {
@@ -12434,8 +12395,11 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": 80,
-    "status": null
+    "startPct": 65,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6966": {
     "club": "como",
@@ -12674,7 +12638,7 @@
       "medV": 5.5,
       "pres": 5
     },
-    "startPct": 55,
+    "startPct": 60,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -12686,10 +12650,10 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.5,
         5.5,
         null,
         null,
+        5.5,
         5.5
       ],
       "g": 0,
@@ -12705,9 +12669,9 @@
       "gs": 0,
       "medFV": 5.5,
       "medV": 5.5,
-      "pres": 12
+      "pres": 13
     },
-    "startPct": 80,
+    "startPct": null,
     "status": null
   },
   "6990": {
@@ -12716,11 +12680,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.5,
         4.5,
         null,
         null,
-        5.0
+        5.0,
+        5.5
       ],
       "g": 0,
       "gs": 0,
@@ -12735,9 +12699,9 @@
       "gs": 0,
       "medFV": 5.5,
       "medV": 5.5,
-      "pres": 13
+      "pres": 14
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "6994": {
@@ -12777,13 +12741,13 @@
     "club": "lecce",
     "id": 7001,
     "last5": {
-      "a": 0,
+      "a": 1,
       "fv": [
-        7.0,
         6.0,
         null,
         6.0,
-        5.5
+        5.5,
+        7.5
       ],
       "g": 0,
       "gs": 0,
@@ -12792,19 +12756,16 @@
     "name": "N'Dri",
     "role": "A",
     "season": {
-      "a": 0,
+      "a": 1,
       "cs": null,
       "g": 1,
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 13
+      "pres": 14
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "7008": {
     "club": "milan",
@@ -12842,11 +12803,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         10.5,
         6.0,
-        5.5
+        5.5,
+        6.0
       ],
       "g": 1,
       "gs": 0,
@@ -12861,9 +12822,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 13
+      "pres": 14
     },
-    "startPct": 90,
+    "startPct": null,
     "status": {
       "kind": "warned",
       "text": ""
@@ -13079,7 +13040,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": 50,
+    "startPct": 55,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -13158,10 +13119,10 @@
       "a": 0,
       "fv": [
         null,
-        null,
         10.0,
         5.0,
-        5.0
+        5.0,
+        null
       ],
       "g": 1,
       "gs": 0,
@@ -13178,23 +13139,20 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "7071": {
     "club": "inter",
     "id": 7071,
     "last5": {
-      "a": 0,
+      "a": 1,
       "fv": [
-        9.5,
         null,
         6.0,
         14.0,
-        5.5
+        5.5,
+        11.5
       ],
       "g": 3,
       "gs": 0,
@@ -13203,19 +13161,16 @@
     "name": "Esposito F.P.",
     "role": "A",
     "season": {
-      "a": 1,
+      "a": 2,
       "cs": null,
-      "g": 5,
+      "g": 6,
       "gs": 0,
-      "medFV": 6.25,
-      "medV": 6.25,
-      "pres": 12
+      "medFV": 6.5,
+      "medV": 6.5,
+      "pres": 13
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "7078": {
     "club": "fiorentina",
@@ -13472,10 +13427,10 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         6.5,
         5.5,
         10.0,
+        6.0,
         6.0
       ],
       "g": 1,
@@ -13491,9 +13446,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 15
+      "pres": 16
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "7138": {
@@ -13763,8 +13718,11 @@
       "medV": 5.5,
       "pres": 6
     },
-    "startPct": 40,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "injured",
+      "text": "L'attaccante KO il 16 dicembre in Coppa Italia vittima di una lesione di alto grado del bicipite femorale destro, rientro in campo da metà febbraio."
+    }
   },
   "7164": {
     "club": "lecce",
@@ -13793,7 +13751,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "7165": {
@@ -13886,7 +13844,7 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": 80,
+    "startPct": 90,
     "status": null
   },
   "7181": {
@@ -13930,8 +13888,8 @@
       "fv": [
         null,
         null,
-        null,
         6.5,
+        null,
         null
       ],
       "g": 0,
@@ -13949,7 +13907,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": 35,
+    "startPct": null,
     "status": null
   },
   "7183": {
@@ -14423,15 +14381,15 @@
     "last5": {
       "a": 1,
       "fv": [
-        null,
         4.0,
         null,
         8.0,
-        6.0
+        6.0,
+        5.0
       ],
       "g": 0,
       "gs": 0,
-      "played": 3
+      "played": 4
     },
     "name": "Siebert",
     "role": "D",
@@ -14440,13 +14398,13 @@
       "cs": 3,
       "g": 1,
       "gs": 0,
-      "medFV": 6.0,
-      "medV": 6.0,
-      "pres": 13
+      "medFV": 5.5,
+      "medV": 5.75,
+      "pres": 14
     },
-    "startPct": 55,
+    "startPct": null,
     "status": {
-      "kind": "doubtful",
+      "kind": "warned",
       "text": ""
     }
   },
@@ -14460,11 +14418,11 @@
         null,
         null,
         null,
-        null
+        6.0
       ],
       "g": 0,
       "gs": 0,
-      "played": 0
+      "played": 1
     },
     "name": "Gorter",
     "role": "C",
@@ -14473,11 +14431,11 @@
       "cs": null,
       "g": 1,
       "gs": 0,
-      "medFV": 6.25,
-      "medV": 5.75,
-      "pres": 4
+      "medFV": 6.0,
+      "medV": 6.0,
+      "pres": 5
     },
-    "startPct": 40,
+    "startPct": null,
     "status": null
   },
   "7249": {
@@ -14516,15 +14474,15 @@
     "last5": {
       "a": 0,
       "fv": [
-        5.5,
         null,
         null,
         5.5,
-        6.0
+        6.0,
+        null
       ],
       "g": 0,
       "gs": 0,
-      "played": 3
+      "played": 2
     },
     "name": "Stulic",
     "role": "A",
@@ -14537,7 +14495,7 @@
       "medV": 5.5,
       "pres": 10
     },
-    "startPct": 60,
+    "startPct": null,
     "status": null
   },
   "7253": {
@@ -14597,10 +14555,10 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": 60,
+    "startPct": 0,
     "status": {
-      "kind": "doubtful",
-      "text": ""
+      "kind": "injured",
+      "text": "Il difensore si è fermato nella rifinitura di venerdì pomeriggio per un affaticamento muscolare alla gamba destra e non è stato convocato contro il Sassuolo. Da valutare."
     }
   },
   "7260": {
@@ -14690,11 +14648,8 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": 0,
-    "status": {
-      "kind": "injured",
-      "text": "L'attaccante vittima di un problema alla caviglia a fine settembre. Ha deciso di operarsi, lungo stop di circa tre mesi e possibile ritorno in campo da fine gennaio."
-    }
+    "startPct": 30,
+    "status": null
   },
   "7274": {
     "club": "cagliari",
@@ -14753,8 +14708,11 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": 55,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7294": {
     "club": "fiorentina",
@@ -14786,7 +14744,7 @@
     "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il terzino mancino viola KO il 7 dicembre contro il Cagliari vittima di un guaio muscolare alla gamba. Condizioni da valutare e di certo assente domenica al Franchi contro il Bologna in campionato, rischia un lungo stop."
+      "text": "il terzino mancino viola KO il 7 dicembre contro il Cagliari vittima di una lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio."
     }
   },
   "7301": {
@@ -14930,7 +14888,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "7314": {
@@ -14939,15 +14897,15 @@
     "last5": {
       "a": 1,
       "fv": [
-        6.5,
         8.0,
         null,
         null,
-        5.5
+        5.5,
+        null
       ],
       "g": 0,
       "gs": 0,
-      "played": 3
+      "played": 2
     },
     "name": "Taylor K.",
     "role": "C",
@@ -14960,7 +14918,7 @@
       "medV": 6.5,
       "pres": 13
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "7317": {
@@ -15020,7 +14978,7 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "injured",
       "text": "Lavoro a parte nei giorni scorsi a Martignano per il centrocampista a causa di un fastidioso mal di schiena, forfait anche per sabato contro l'Inter. Da valutare."
@@ -15034,9 +14992,9 @@
       "fv": [
         null,
         null,
-        null,
         6.0,
-        5.5
+        5.5,
+        null
       ],
       "g": 0,
       "gs": 0,
@@ -15053,7 +15011,7 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": 30,
+    "startPct": null,
     "status": null
   },
   "7322": {
@@ -15063,10 +15021,10 @@
       "a": 0,
       "fv": [
         5.5,
-        5.5,
         null,
         6.0,
-        5.5
+        5.5,
+        5.0
       ],
       "g": 0,
       "gs": 0,
@@ -15081,9 +15039,9 @@
       "gs": 0,
       "medFV": 5.5,
       "medV": 5.5,
-      "pres": 14
+      "pres": 15
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "7326": {
@@ -15113,7 +15071,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": 50,
+    "startPct": 55,
     "status": null
   },
   "7329": {
@@ -15203,7 +15161,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 5,
+    "startPct": null,
     "status": null
   },
   "7338": {
@@ -15323,7 +15281,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 10,
+    "startPct": null,
     "status": null
   },
   "7346": {
@@ -15749,7 +15707,7 @@
       "medV": 5.5,
       "pres": 10
     },
-    "startPct": 40,
+    "startPct": 50,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -15812,11 +15770,8 @@
       "medV": 6.25,
       "pres": 10
     },
-    "startPct": 0,
-    "status": {
-      "kind": "injured",
-      "text": "il centrocampista KO il 29 novembre contro la Juve vittima di un guaio muscolare alla gamba e assente contro Bologna e Monza. Da valutare in settimana verso la sfida di sabato in casa del Milan nella 16a di campionato."
-    }
+    "startPct": 60,
+    "status": null
   },
   "7413": {
     "club": "genoa",
@@ -15935,7 +15890,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": 55,
+    "startPct": 60,
     "status": null
   },
   "7449": {
@@ -15995,7 +15950,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 35,
+    "startPct": 30,
     "status": null
   },
   "7454": {
@@ -16038,11 +15993,11 @@
         null,
         null,
         null,
-        null
+        6.0
       ],
       "g": 0,
       "gs": 0,
-      "played": 0
+      "played": 1
     },
     "name": "El Azzouzi A.",
     "role": "C",
@@ -16051,11 +16006,11 @@
       "cs": null,
       "g": 0,
       "gs": 0,
-      "medFV": null,
-      "medV": null,
-      "pres": 0
+      "medFV": 6.0,
+      "medV": 6.0,
+      "pres": 1
     },
-    "startPct": 10,
+    "startPct": null,
     "status": null
   },
   "7457": {
@@ -16085,11 +16040,8 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": 45,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": 5,
+    "status": null
   },
   "7463": {
     "club": "frosinone",
@@ -16118,7 +16070,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 5,
+    "startPct": null,
     "status": null
   },
   "7464": {
@@ -16148,11 +16100,8 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": 85,
+    "status": null
   },
   "7466": {
     "club": "frosinone",
@@ -16181,7 +16130,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "7467": {
@@ -16190,11 +16139,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         6.0,
         5.0,
-        null
+        null,
+        4.5
       ],
       "g": 0,
       "gs": 0,
@@ -16209,9 +16158,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 12
+      "pres": 13
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "7468": {
@@ -16241,7 +16190,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "7469": {
@@ -16250,11 +16199,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        5.0,
         null,
         6.0,
         6.5,
-        5.5
+        5.5,
+        4.5
       ],
       "g": 0,
       "gs": 0,
@@ -16269,9 +16218,9 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 13
+      "pres": 14
     },
-    "startPct": 80,
+    "startPct": null,
     "status": null
   },
   "7470": {
@@ -16301,7 +16250,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "7471": {
@@ -16331,7 +16280,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "7472": {
@@ -16340,11 +16289,11 @@
     "last5": {
       "a": 1,
       "fv": [
-        6.5,
         null,
         6.5,
         6.5,
-        7.5
+        7.5,
+        4.5
       ],
       "g": 0,
       "gs": 0,
@@ -16357,11 +16306,11 @@
       "cs": null,
       "g": 5,
       "gs": 0,
-      "medFV": 7.0,
+      "medFV": 6.5,
       "medV": 6.5,
-      "pres": 14
+      "pres": 15
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "7473": {
@@ -16370,15 +16319,15 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         null,
         5.5,
+        null,
         null
       ],
       "g": 0,
       "gs": 0,
-      "played": 2
+      "played": 1
     },
     "name": "Cichella",
     "role": "C",
@@ -16391,7 +16340,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": 60,
+    "startPct": null,
     "status": null
   },
   "7474": {
@@ -16421,7 +16370,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "7475": {
@@ -16790,8 +16739,11 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": 30,
-    "status": null
+    "startPct": 35,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7528": {
     "club": "bologna",
@@ -16820,7 +16772,7 @@
       "medV": 5.5,
       "pres": 3
     },
-    "startPct": 85,
+    "startPct": 80,
     "status": null
   },
   "7529": {
@@ -16851,7 +16803,10 @@
       "pres": 5
     },
     "startPct": 40,
-    "status": null
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7531": {
     "club": "venezia",
@@ -16973,7 +16928,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 1,
+    "startPct": null,
     "status": null
   },
   "7535": {
@@ -17123,7 +17078,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 20,
+    "startPct": null,
     "status": null
   },
   "7545": {
@@ -17276,7 +17231,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 40,
+    "startPct": null,
     "status": null
   },
   "7551": {
@@ -17285,13 +17240,13 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.0,
         null,
         6.0,
         6.5,
-        9.5
+        9.5,
+        9.0
       ],
-      "g": 1,
+      "g": 2,
       "gs": 0,
       "played": 4
     },
@@ -17300,13 +17255,13 @@
     "season": {
       "a": 4,
       "cs": null,
-      "g": 3,
+      "g": 4,
       "gs": 0,
       "medFV": 6.5,
       "medV": 6.5,
-      "pres": 14
+      "pres": 15
     },
-    "startPct": 90,
+    "startPct": null,
     "status": null
   },
   "7553": {
@@ -17318,8 +17273,8 @@
         null,
         null,
         null,
-        null,
-        5.0
+        5.0,
+        null
       ],
       "g": 0,
       "gs": 0,
@@ -17336,7 +17291,7 @@
       "medV": 5.5,
       "pres": 3
     },
-    "startPct": 30,
+    "startPct": null,
     "status": null
   },
   "7554": {
@@ -17366,7 +17321,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": 60,
+    "startPct": 55,
     "status": null
   },
   "7556": {
@@ -17396,7 +17351,7 @@
       "medV": 6.75,
       "pres": 12
     },
-    "startPct": 55,
+    "startPct": 60,
     "status": {
       "kind": "doubtful",
       "text": ""
@@ -17429,7 +17384,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "7560": {
@@ -17459,7 +17414,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 1,
+    "startPct": null,
     "status": null
   },
   "7561": {
@@ -17612,7 +17567,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": 0,
+    "startPct": null,
     "status": null
   },
   "7572": {
@@ -17771,7 +17726,7 @@
     "last5": {
       "a": 0,
       "fv": [
-        6.5,
+        null,
         null,
         null,
         null,
@@ -17779,7 +17734,7 @@
       ],
       "g": 0,
       "gs": 0,
-      "played": 1
+      "played": 0
     },
     "name": "Sutalo J.",
     "role": "D",
@@ -17792,7 +17747,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": 0,
+    "startPct": null,
     "status": {
       "kind": "injured",
       "text": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla fine di dicembre."
@@ -17936,11 +17891,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        5.0,
         6.0,
         null,
         null,
-        5.5
+        5.5,
+        6.0
       ],
       "g": 0,
       "gs": 0,
@@ -17955,13 +17910,10 @@
       "gs": 0,
       "medFV": 5.5,
       "medV": 5.5,
-      "pres": 12
+      "pres": 13
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "7603": {
     "club": "juventus",
@@ -18032,11 +17984,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        5.5,
         null,
         null,
         null,
-        null
+        null,
+        5.5
       ],
       "g": 0,
       "gs": 0,
@@ -18051,9 +18003,9 @@
       "gs": 0,
       "medFV": 5.5,
       "medV": 5.5,
-      "pres": 2
+      "pres": 3
     },
-    "startPct": 40,
+    "startPct": null,
     "status": null
   },
   "7608": {
@@ -18086,13 +18038,37 @@
     "startPct": 55,
     "status": null
   },
+  "7609": {
+    "club": null,
+    "id": 7609,
+    "last5": {
+      "a": 0,
+      "fv": [],
+      "g": 0,
+      "gs": 0,
+      "played": 0
+    },
+    "name": "Bovio",
+    "role": "D",
+    "season": {
+      "a": 0,
+      "cs": 0,
+      "g": 0,
+      "gs": 0,
+      "medFV": null,
+      "medV": null,
+      "pres": 0
+    },
+    "startPct": null,
+    "status": null
+  },
   "7610": {
     "club": "frosinone",
     "id": 7610,
     "last5": {
       "a": 0,
       "fv": [
-        5.5,
+        null,
         null,
         null,
         null,
@@ -18100,7 +18076,7 @@
       ],
       "g": 0,
       "gs": 0,
-      "played": 1
+      "played": 0
     },
     "name": "Birligea",
     "role": "A",
@@ -18113,11 +18089,8 @@
       "medV": 6.5,
       "pres": 3
     },
-    "startPct": 0,
-    "status": {
-      "kind": "injured",
-      "text": "l'attaccante alle prese con un guaio muscolare al bicipite femorale destro, sulla via del recupero, ma da valutare nella rifinitura le possibilità di convocazione già venerdì contro la Lazio."
-    }
+    "startPct": null,
+    "status": null
   },
   "7611": {
     "club": "udinese",
@@ -18155,11 +18128,11 @@
     "last5": {
       "a": 1,
       "fv": [
-        6.0,
         null,
         17.0,
         11.5,
-        5.5
+        5.5,
+        4.0
       ],
       "g": 4,
       "gs": 0,
@@ -18174,13 +18147,10 @@
       "gs": 0,
       "medFV": 6.0,
       "medV": 6.0,
-      "pres": 6
+      "pres": 7
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "7615": {
     "club": "parma",
@@ -18248,15 +18218,15 @@
     "last5": {
       "a": 0,
       "fv": [
-        null,
         5.5,
         null,
         6.0,
-        5.0
+        5.0,
+        6.0
       ],
       "g": 0,
       "gs": 0,
-      "played": 3
+      "played": 4
     },
     "name": "Monteiro J.",
     "role": "C",
@@ -18267,13 +18237,10 @@
       "gs": 0,
       "medFV": 5.5,
       "medV": 5.5,
-      "pres": 9
+      "pres": 10
     },
-    "startPct": 60,
-    "status": {
-      "kind": "doubtful",
-      "text": ""
-    }
+    "startPct": null,
+    "status": null
   },
   "7620": {
     "club": "monza",
@@ -18395,7 +18362,7 @@
       "medV": 5.5,
       "pres": 8
     },
-    "startPct": 60,
+    "startPct": 55,
     "status": null
   },
   "7624": {
@@ -18458,8 +18425,11 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": 50,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7626": {
     "club": "atalanta",
@@ -18551,7 +18521,7 @@
       "medV": 5.75,
       "pres": 10
     },
-    "startPct": 40,
+    "startPct": 50,
     "status": null
   },
   "7629": {
@@ -18668,11 +18638,11 @@
     "last5": {
       "a": 0,
       "fv": [
-        null,
         5.5,
         null,
         null,
-        5.5
+        5.5,
+        null
       ],
       "g": 0,
       "gs": 0,
@@ -18689,7 +18659,7 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": 30,
+    "startPct": null,
     "status": null
   },
   "7648": {
@@ -18741,11 +18711,17 @@
     "status": null
   },
   "7652": {
-    "club": null,
+    "club": "udinese",
     "id": 7652,
     "last5": {
       "a": 0,
-      "fv": [],
+      "fv": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
       "g": 0,
       "gs": 0,
       "played": 0
@@ -18761,7 +18737,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 15,
     "status": null
   },
   "7653": {
@@ -19052,7 +19028,7 @@
     "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da febbraio."
+      "text": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da fine febbraio."
     }
   }
 }

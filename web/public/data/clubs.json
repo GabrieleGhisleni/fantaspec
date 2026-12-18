@@ -201,17 +201,17 @@
     },
     "form": [
       "L",
-      "L",
       "W",
       "D",
-      "W"
+      "W",
+      "L"
     ],
-    "ga": 26,
-    "gf": 35,
+    "ga": 32,
+    "gf": 37,
     "home": {
-      "ga": 10,
-      "gf": 23,
-      "played": 8
+      "ga": 16,
+      "gf": 25,
+      "played": 9
     },
     "key": "frosinone",
     "name": "Frosinone",
@@ -222,12 +222,12 @@
         "L",
         "L"
       ],
-      "home": true,
-      "kickoff": "2026-12-18T18:30:00+01:00",
-      "matchday": 16,
-      "opponent": "lazio"
+      "home": false,
+      "kickoff": "2027-01-02T18:00:00+01:00",
+      "matchday": 17,
+      "opponent": "roma"
     },
-    "played": 15,
+    "played": 16,
     "points": 27,
     "position": 6
   },
@@ -272,19 +272,19 @@
   },
   "inter": {
     "away": {
-      "ga": 14,
-      "gf": 17,
-      "played": 7
+      "ga": 15,
+      "gf": 22,
+      "played": 8
     },
     "form": [
-      "W",
       "D",
       "W",
       "D",
-      "D"
+      "D",
+      "W"
     ],
-    "ga": 24,
-    "gf": 43,
+    "ga": 25,
+    "gf": 48,
     "home": {
       "ga": 10,
       "gf": 26,
@@ -295,18 +295,18 @@
     "next": {
       "h2h": [
         "W",
-        "W",
-        "W",
+        "L",
+        "L",
         "W",
         "W"
       ],
-      "home": false,
-      "kickoff": "2026-12-18T20:45:00+01:00",
-      "matchday": 16,
-      "opponent": "lecce"
+      "home": true,
+      "kickoff": "2027-01-03T12:30:00+01:00",
+      "matchday": 17,
+      "opponent": "sassuolo"
     },
-    "played": 15,
-    "points": 34,
+    "played": 16,
+    "points": 37,
     "position": 2
   },
   "juventus": {
@@ -350,19 +350,19 @@
   },
   "lazio": {
     "away": {
-      "ga": 5,
-      "gf": 17,
-      "played": 7
+      "ga": 7,
+      "gf": 23,
+      "played": 8
     },
     "form": [
-      "D",
       "W",
       "W",
       "D",
+      "W",
       "W"
     ],
-    "ga": 13,
-    "gf": 34,
+    "ga": 15,
+    "gf": 40,
     "home": {
       "ga": 8,
       "gf": 17,
@@ -372,18 +372,19 @@
     "name": "Lazio",
     "next": {
       "h2h": [
-        "W",
-        "W",
-        "W",
-        "W"
+        "L",
+        "L",
+        "L",
+        "D",
+        "L"
       ],
       "home": false,
-      "kickoff": "2026-12-18T18:30:00+01:00",
-      "matchday": 16,
-      "opponent": "frosinone"
+      "kickoff": "2027-01-02T15:00:00+01:00",
+      "matchday": 17,
+      "opponent": "fiorentina"
     },
-    "played": 15,
-    "points": 39,
+    "played": 16,
+    "points": 42,
     "position": 1
   },
   "lecce": {
@@ -393,18 +394,18 @@
       "played": 8
     },
     "form": [
-      "D",
       "L",
       "L",
       "W",
+      "L",
       "L"
     ],
-    "ga": 28,
-    "gf": 14,
+    "ga": 33,
+    "gf": 15,
     "home": {
-      "ga": 15,
-      "gf": 6,
-      "played": 7
+      "ga": 20,
+      "gf": 7,
+      "played": 8
     },
     "key": "lecce",
     "name": "Lecce",
@@ -413,15 +414,14 @@
         "L",
         "L",
         "L",
-        "L",
         "L"
       ],
-      "home": true,
-      "kickoff": "2026-12-18T20:45:00+01:00",
-      "matchday": 16,
-      "opponent": "inter"
+      "home": false,
+      "kickoff": "2027-01-03T15:00:00+01:00",
+      "matchday": 17,
+      "opponent": "como"
     },
-    "played": 15,
+    "played": 16,
     "points": 13,
     "position": 15
   },
