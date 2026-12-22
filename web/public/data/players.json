@@ -26,7 +26,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "152": {
@@ -56,11 +56,8 @@
       "medV": 6.5,
       "pres": 12
     },
-    "startPct": null,
-    "status": {
-      "kind": "injured",
-      "text": "Il polacco il 9 dicembre in Champions League a Dortmund ha ravvisato un nuovo fastidio al piede, tornerà convocabile in campionato dalla fine di dicembre."
-    }
+    "startPct": 55,
+    "status": null
   },
   "158": {
     "club": "fiorentina",
@@ -89,7 +86,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "184": {
@@ -119,8 +116,11 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
-    "status": null
+    "startPct": 65,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "1850": {
     "club": "atalanta",
@@ -149,7 +149,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "1852": {
@@ -179,8 +179,11 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "1870": {
     "club": "inter",
@@ -209,7 +212,7 @@
       "medV": 6.25,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "1871": {
@@ -239,7 +242,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "1926": {
@@ -269,7 +272,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "1930": {
@@ -299,7 +302,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "1933": {
@@ -329,8 +332,11 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "injured",
+      "text": "il centrocampista KO contro il Cagliari per una lesione ai flessori della coscia destra il 20 dicembre dopo aver segnato il gol vittoria. Condizioni da valutare, ma va verso il forfait per il 2 gennaio contro il Venezia."
+    }
   },
   "2012": {
     "club": "juventus",
@@ -359,7 +365,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "2038": {
@@ -389,7 +395,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "2061": {
@@ -419,7 +425,7 @@
       "medV": 6.0,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2077": {
@@ -449,8 +455,11 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "2097": {
     "club": "como",
@@ -479,7 +488,7 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "l'attaccante si sottoporrà a nuove cure per un problema osseo alla gamba destra. Ipotizziamo un recupero da fine gennaio, ma la situazione rimane da monitorare."
@@ -512,7 +521,7 @@
       "medV": 6.5,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "2115": {
@@ -542,7 +551,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "2120": {
@@ -572,7 +581,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "2127": {
@@ -602,7 +611,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "2134": {
@@ -632,7 +641,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2137": {
@@ -662,7 +671,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "2155": {
@@ -692,7 +701,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "2167": {
@@ -722,10 +731,10 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 50,
     "status": {
-      "kind": "injured",
-      "text": "Il centrocampista offensivo dei rossoblù il 15 dicembre in Coppa Italia ha rimediato una forte contusione all'emitorace sinistro e salterà la trasferta di domenica contro la Fiorentina in campionato. Da valutare in vista della 17a giornata."
+      "kind": "doubtful",
+      "text": ""
     }
   },
   "2169": {
@@ -755,7 +764,7 @@
       "medV": 6.0,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "2170": {
@@ -785,7 +794,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "218": {
@@ -815,7 +824,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "2188": {
@@ -845,7 +854,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "219": {
@@ -875,7 +884,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "2194": {
@@ -905,11 +914,8 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
-    "status": {
-      "kind": "injured",
-      "text": "il turco il 22 novembre a Bergamo ha ravvisato un risentimento muscolare ai flessori della coscia destra, rientro in campo dalla fine di dicembre."
-    }
+    "startPct": 60,
+    "status": null
   },
   "22": {
     "club": "roma",
@@ -938,7 +944,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "2263": {
@@ -968,7 +974,7 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "2296": {
@@ -998,10 +1004,10 @@
       "medV": 6.25,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 25,
     "status": {
-      "kind": "injured",
-      "text": "nell'allenamento del 9 dicembre il difensore ha rimediato una lesione di secondo grado del complesso capsulo-legamentoso laterale della caviglia. Rischio operazione, tempi di recupero da valutare (senza operazione potrebbe rivedersi dalla prima metà di gennaio)."
+      "kind": "doubtful",
+      "text": ""
     }
   },
   "2297": {
@@ -1031,7 +1037,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "2379": {
@@ -1061,10 +1067,10 @@
       "medV": 6.75,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il francese frenato da una lesione del muscolo bicipite femorale della coscia sinistra, nuovi controlli medici previsti prima di Natale. Ipotesi di ritorno in campo dalla prima metà di gennaio."
+      "text": "il francese frenato da una lesione del muscolo bicipite femorale della coscia sinistra. Ipotesi di ritorno in campo dalla prima metà di gennaio, ci proverà per il 9 contro la Roma."
     }
   },
   "2401": {
@@ -1094,7 +1100,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "2404": {
@@ -1124,7 +1130,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "2423": {
@@ -1154,7 +1160,7 @@
       "medV": 7.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2514": {
@@ -1184,7 +1190,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "2517": {
@@ -1214,10 +1220,10 @@
       "medV": 6.5,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il belga condizionato da un fastidio alla caviglia, ancora venerdì ha lavorato in personalizzato a Castelvolturno. Assente per domenica a Bergamo. Da valutare."
+      "text": "il belga condizionato da un fastidio alla caviglia, lavora in personalizzato a Castelvolturno. Da valutare verso la sfida di Parma del 3 gennaio."
     }
   },
   "252": {
@@ -1247,7 +1253,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 10,
     "status": null
   },
   "2521": {
@@ -1277,7 +1283,7 @@
       "medV": 5.75,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2525": {
@@ -1307,7 +1313,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2528": {
@@ -1337,7 +1343,7 @@
       "medV": 6.5,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2529": {
@@ -1367,7 +1373,7 @@
       "medV": 5.75,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "2531": {
@@ -1397,7 +1403,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "254": {
@@ -1427,7 +1433,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "256": {
@@ -1457,10 +1463,10 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
-      "kind": "warned",
-      "text": ""
+      "kind": "suspended",
+      "text": "squalificato nella 17a giornata di campionato"
     }
   },
   "2593": {
@@ -1490,7 +1496,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "2606": {
@@ -1520,7 +1526,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2640": {
@@ -1550,7 +1556,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "2724": {
@@ -1580,7 +1586,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il difensore operato nella seconda metà di luglio al menisco del ginocchio destro. Sta recuperando lentamente, ipotizziamo possa tornare arruolabile dalla prima metà di gennaio."
@@ -1613,7 +1619,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "2741": {
@@ -1643,7 +1649,7 @@
       "medV": 6.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2764": {
@@ -1673,7 +1679,7 @@
       "medV": 6.5,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2765": {
@@ -1703,8 +1709,11 @@
       "medV": 5.5,
       "pres": 13
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "2766": {
     "club": "udinese",
@@ -1733,7 +1742,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2788": {
@@ -1763,7 +1772,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2809": {
@@ -1793,7 +1802,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "2814": {
@@ -1823,7 +1832,7 @@
       "medV": 7.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "2815": {
@@ -1853,10 +1862,10 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il portiere fermo da ottobre per un problema alla spalla, possibile rivederlo tra i convocati dal mese di gennaio."
+      "text": "il portiere fermo da ottobre per un problema alla spalla, ipotizziamo la possibilità di rivederlo tra i convocati dalla fine di gennaio."
     }
   },
   "2816": {
@@ -1886,8 +1895,11 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "283": {
     "club": "juventus",
@@ -1916,7 +1928,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "2832": {
@@ -1946,7 +1958,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "2845": {
@@ -1976,7 +1988,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "2848": {
@@ -2006,7 +2018,7 @@
       "medV": 6.25,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2857": {
@@ -2036,7 +2048,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "2874": {
@@ -2066,7 +2078,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "294": {
@@ -2096,7 +2108,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 15,
     "status": null
   },
   "3": {
@@ -2126,7 +2138,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "309": {
@@ -2156,8 +2168,11 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "313": {
     "club": "como",
@@ -2186,7 +2201,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "327": {
@@ -2216,7 +2231,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "333": {
@@ -2246,7 +2261,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "383": {
@@ -2276,7 +2291,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "4": {
@@ -2306,7 +2321,7 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4137": {
@@ -2336,7 +2351,7 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "Il difensore si è fermato nell'allenamento del 12 dicembre vittima di una lesione di basso grado del muscolo pettineo della coscia sinistra, recuperabile dalla prima metà di gennaio."
@@ -2369,7 +2384,7 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "4159": {
@@ -2399,7 +2414,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4177": {
@@ -2429,7 +2444,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "4179": {
@@ -2459,8 +2474,11 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "418": {
     "club": "como",
@@ -2489,7 +2507,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 15,
     "status": null
   },
   "4199": {
@@ -2519,7 +2537,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "4210": {
@@ -2549,8 +2567,11 @@
       "medV": 5.0,
       "pres": 5
     },
-    "startPct": null,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "injured",
+      "text": "il colombiano KO il 20 dicembre a Torino contro i granata per un risentimento muscolare alla gamba destra che andrà valutato nei prossimi giorni."
+    }
   },
   "4220": {
     "club": "napoli",
@@ -2579,8 +2600,11 @@
       "medV": 5.5,
       "pres": 12
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4236": {
     "club": "sassuolo",
@@ -2609,7 +2633,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4260": {
@@ -2639,7 +2663,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4263": {
@@ -2669,7 +2693,7 @@
       "medV": 5.5,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "4287": {
@@ -2699,8 +2723,11 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4312": {
     "club": "milan",
@@ -2729,7 +2756,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4317": {
@@ -2759,7 +2786,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4349": {
@@ -2789,7 +2816,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4359": {
@@ -2819,8 +2846,11 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4360": {
     "club": "cagliari",
@@ -2849,7 +2879,7 @@
       "medV": 6.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4364": {
@@ -2879,7 +2909,7 @@
       "medV": 5.75,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "4371": {
@@ -2909,7 +2939,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "4374": {
@@ -2939,8 +2969,11 @@
       "medV": 5.0,
       "pres": 3
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4375": {
     "club": "frosinone",
@@ -2969,7 +3002,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "4378": {
@@ -2999,7 +3032,7 @@
       "medV": 5.25,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "4387": {
@@ -3029,7 +3062,7 @@
       "medV": 6.0,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "4401": {
@@ -3059,7 +3092,7 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il difensore KO l'11 ottobre contro il Sassuolo vittima di una lesione del flessore della coscia sinistra con parziale interessamento tendineo. Lo stop sarà lungo, anche con la terapia conservativa. Ipotesi rientro in campo da fine gennaio."
@@ -3092,7 +3125,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "4431": {
@@ -3122,10 +3155,10 @@
       "medV": 6.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da inizio gennaio."
+      "text": "il portiere KO per un lesione del menisco mediale del ginocchio sinistro dalla sfida del 22 novembre contro l'Inter. Recuperabile da metà gennaio."
     }
   },
   "4433": {
@@ -3155,7 +3188,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4436": {
@@ -3185,7 +3218,7 @@
       "medV": 6.5,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4459": {
@@ -3215,7 +3248,7 @@
       "medV": 6.5,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "4461": {
@@ -3245,7 +3278,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "4463": {
@@ -3275,8 +3308,11 @@
       "medV": 6.5,
       "pres": 10
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4465": {
     "club": "fiorentina",
@@ -3305,7 +3341,7 @@
       "medV": 5.5,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4468": {
@@ -3335,7 +3371,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "4479": {
@@ -3365,8 +3401,11 @@
       "medV": 5.5,
       "pres": 10
     },
-    "startPct": null,
-    "status": null
+    "startPct": 65,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4485": {
     "club": "monza",
@@ -3395,7 +3434,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4502": {
@@ -3425,7 +3464,7 @@
       "medV": 5.75,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 100,
     "status": null
   },
   "4510": {
@@ -3455,7 +3494,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "4518": {
@@ -3485,7 +3524,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "460": {
@@ -3515,7 +3554,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "4657": {
@@ -3545,7 +3584,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4664": {
@@ -3575,7 +3614,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4686": {
@@ -3605,7 +3644,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "4705": {
@@ -3635,9 +3674,9 @@
       "medV": 6.5,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 60,
     "status": {
-      "kind": "warned",
+      "kind": "doubtful",
       "text": ""
     }
   },
@@ -3668,7 +3707,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "4734": {
@@ -3698,7 +3737,7 @@
       "medV": 6.5,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4751": {
@@ -3728,7 +3767,7 @@
       "medV": 6.5,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4772": {
@@ -3758,7 +3797,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "4777": {
@@ -3788,7 +3827,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4807": {
@@ -3818,7 +3857,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4817": {
@@ -3848,7 +3887,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "4845": {
@@ -3878,7 +3917,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "4856": {
@@ -3908,10 +3947,10 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop. Ipotesi di rientro in campo da aprile."
+      "text": "Il nigeriano dal 21 ottobre fermato dalla rottura del tendine del muscolo tensore della fascia lata dell'anca sinistra. Operato il 4 novembre, lungo stop. Ipotesi di rientro in campo da inizio marzo."
     }
   },
   "4867": {
@@ -3941,7 +3980,7 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "487": {
@@ -3971,7 +4010,7 @@
       "medV": 5.5,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 20,
     "status": null
   },
   "4870": {
@@ -4001,7 +4040,7 @@
       "medV": 5.75,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4871": {
@@ -4031,7 +4070,7 @@
       "medV": 7.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "4887": {
@@ -4061,7 +4100,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4892": {
@@ -4091,10 +4130,10 @@
       "medV": 6.25,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da febbraio)."
+      "text": "Il belga fermo da inizio ottobre per un problema alla caviglia destra e operata il 13 ottobre. Stop lungo e lo rivedremo in campo nel 2027 inoltrato (ipotesi da fine febbraio)."
     }
   },
   "4896": {
@@ -4124,7 +4163,7 @@
       "medV": 6.25,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4911": {
@@ -4154,7 +4193,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "4923": {
@@ -4184,7 +4223,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "L'attaccante KO il 22 novembre sul campo del Sassuolo vittima di una lesione del legamento crociato anteriore del ginocchio destro. Operato il 3 dicembre a Lione, il suo campionato si è chiuso anzitempo."
@@ -4217,8 +4256,11 @@
       "medV": 5.75,
       "pres": 14
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4929": {
     "club": "cagliari",
@@ -4247,7 +4289,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "4930": {
@@ -4301,7 +4343,7 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "4952": {
@@ -4331,11 +4373,8 @@
       "medV": 6.25,
       "pres": 12
     },
-    "startPct": null,
-    "status": {
-      "kind": "suspended",
-      "text": "squalificato nella 16a giornata di campionato"
-    }
+    "startPct": 75,
+    "status": null
   },
   "4957": {
     "club": "venezia",
@@ -4364,7 +4403,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "4964": {
@@ -4394,7 +4433,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4970": {
@@ -4424,7 +4463,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4973": {
@@ -4454,7 +4493,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4976": {
@@ -4484,7 +4523,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "4994": {
@@ -4514,8 +4553,11 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "4998": {
     "club": "roma",
@@ -4544,10 +4586,10 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il cursore di fascia dei giallorossi frenato nel derby del 13 dicembre da una lesione di primo grado al bicipite femorale destro, recuperabile dalla prima metà di gennaio."
+      "text": "il cursore di fascia dei giallorossi frenato nel derby del 13 dicembre da una lesione di primo grado al bicipite femorale destro, recuperabile dalla prima metà di gennaio (9 gennaio contro il Milan)."
     }
   },
   "5007": {
@@ -4577,7 +4619,7 @@
       "medV": 5.5,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il regista dei salentini KO l'11 ottobre in casa contro il Bologna vittima di una lesione miotendinea del retto femorale sinistro con lesione parziale del tendine, rientro da aprile."
@@ -4610,8 +4652,11 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "injured",
+      "text": "il difensore costretto al cambio il 20 dicembre contro il Cagliari per una distrazione di basso grado ai flessori della coscia sinistra. A rischio forfait nella 17a giornata di campionato contro il Venezia, da valutare."
+    }
   },
   "5022": {
     "club": "milan",
@@ -4640,7 +4685,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5029": {
@@ -4670,7 +4715,7 @@
       "medV": 5.5,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5036": {
@@ -4700,8 +4745,11 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5116": {
     "club": "inter",
@@ -4730,7 +4778,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 70,
     "status": null
   },
   "5119": {
@@ -4760,7 +4808,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "5131": {
@@ -4790,8 +4838,11 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5172": {
     "club": "inter",
@@ -4820,7 +4871,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "526": {
@@ -4850,7 +4901,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "5273": {
@@ -4880,10 +4931,10 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Il cursore di fascia dei rossoneri si è fermato nell'allenamento del 12 dicembre per un problema fisico che andrà valutato. Assente domenica scorsa a Napoli, a rischio forfait anche per sabato al Meazza contro il Como."
+      "text": "Il cursore di fascia dei rossoneri si è fermato nell'allenamento del 12 dicembre per un problema fisico . Assente contro Como e Napoli, a rischio forfait anche contro il Monza alla ripresa del campionato."
     }
   },
   "5295": {
@@ -4913,7 +4964,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5298": {
@@ -4943,11 +4994,8 @@
       "medV": 6.5,
       "pres": 13
     },
-    "startPct": null,
-    "status": {
-      "kind": "suspended",
-      "text": "squalificato nella 16a giornata di campionato"
-    }
+    "startPct": 90,
+    "status": null
   },
   "530": {
     "club": "roma",
@@ -4976,11 +5024,8 @@
       "medV": 6.0,
       "pres": 2
     },
-    "startPct": null,
-    "status": {
-      "kind": "injured",
-      "text": "Il centrocampista dei giallorossi il 20 ottobre in Champions League ha rimediato una lesione di alto grado in corrispondenza della giunzione muscolo - tendinea distale del muscolo semitendinoso della coscia destra. Stop lungo, ipotizziamo un rientro dalla fine di dicembre."
-    }
+    "startPct": 15,
+    "status": null
   },
   "5301": {
     "club": "inter",
@@ -5009,7 +5054,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "5307": {
@@ -5039,7 +5084,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "531": {
@@ -5069,10 +5114,10 @@
       "medV": 5.5,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
-      "kind": "warned",
-      "text": ""
+      "kind": "suspended",
+      "text": "squalificato nella 17a giornata di campionato"
     }
   },
   "5319": {
@@ -5102,9 +5147,9 @@
       "medV": 5.5,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 60,
     "status": {
-      "kind": "warned",
+      "kind": "doubtful",
       "text": ""
     }
   },
@@ -5135,7 +5180,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "5336": {
@@ -5165,7 +5210,7 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "536": {
@@ -5195,7 +5240,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5365": {
@@ -5225,7 +5270,7 @@
       "medV": 5.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5399": {
@@ -5255,7 +5300,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 15,
     "status": null
   },
   "5422": {
@@ -5285,7 +5330,7 @@
       "medV": 6.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5424": {
@@ -5315,7 +5360,7 @@
       "medV": 6.5,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "5427": {
@@ -5345,7 +5390,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "543": {
@@ -5375,7 +5420,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "5436": {
@@ -5405,8 +5450,11 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5449": {
     "club": "fiorentina",
@@ -5435,10 +5483,10 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il cursore di fascia della Viola sta ultimando l'iter di recupero dall'infortunio al legamento crociato al ginocchio, punta a tornare convocabile dalla fine di dicembre."
+      "text": "il cursore di fascia della Viola sta ultimando l'iter di recupero dall'infortunio al legamento crociato al ginocchio, punta a tornare convocabile dall'inizio di gennaio."
     }
   },
   "5453": {
@@ -5468,7 +5516,7 @@
       "medV": 5.5,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "5457": {
@@ -5498,7 +5546,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 100,
     "status": null
   },
   "5462": {
@@ -5528,7 +5576,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 20,
     "status": null
   },
   "5481": {
@@ -5558,8 +5606,11 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5485": {
     "club": "venezia",
@@ -5588,7 +5639,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "5498": {
@@ -5618,7 +5669,7 @@
       "medV": 6.25,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5500": {
@@ -5648,7 +5699,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "5504": {
@@ -5678,7 +5729,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 100,
     "status": null
   },
   "5507": {
@@ -5708,7 +5759,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5514": {
@@ -5738,7 +5789,7 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5520": {
@@ -5768,7 +5819,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5525": {
@@ -5822,7 +5873,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5527": {
@@ -5852,11 +5903,8 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
-    "status": {
-      "kind": "injured",
-      "text": "Il cursore di fascia dei friulani vittima di una lesione all'adduttore sinistro, recuperabile dalla fine di dicembre."
-    }
+    "startPct": 40,
+    "status": null
   },
   "554": {
     "club": "atalanta",
@@ -5885,7 +5933,7 @@
       "medV": 5.5,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "5544": {
@@ -5915,7 +5963,7 @@
       "medV": 5.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "5555": {
@@ -5945,7 +5993,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5559": {
@@ -5975,7 +6023,7 @@
       "medV": 6.5,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5562": {
@@ -6005,10 +6053,10 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, rientro in campo da metà gennaio."
+      "text": "il centrocampista condizionato da una sindrome femoro-rotulea e, dopo un consulto medico a fine agosto, è stato sottoposto il 3 settembre a operazione chirurgica. Lungo stop, rientro in campo da fine gennaio."
     }
   },
   "5578": {
@@ -6038,7 +6086,7 @@
       "medV": 5.5,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "5585": {
@@ -6068,7 +6116,7 @@
       "medV": 7.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5589": {
@@ -6098,7 +6146,7 @@
       "medV": 6.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "5603": {
@@ -6128,10 +6176,10 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dalla fine di dicembre e da valutare la convocazione dalla 17a."
+      "text": "il difensore il 15 ottobre contro l'Inter ha rimediato una lesione mio-fasciale a carico del capo lungo del bicipite femorale della coscia destra, rientro dall'inizio di gennaio e da valutare la convocazione nella 17a contro la Lazio."
     }
   },
   "5620": {
@@ -6161,7 +6209,7 @@
       "medV": 6.5,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": {
       "kind": "warned",
       "text": ""
@@ -6194,7 +6242,7 @@
       "medV": 5.75,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "l'attaccante sta curando una lesione al bicipite femorale destro, ipotizziamo un rientro tra i convocati da gennaio (si teme verso la fine del mese)."
@@ -6227,7 +6275,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "5672": {
@@ -6257,7 +6305,7 @@
       "medV": 6.0,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "5674": {
@@ -6287,7 +6335,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 70,
     "status": null
   },
   "5675": {
@@ -6317,7 +6365,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5678": {
@@ -6347,7 +6395,7 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "Lo svedese KO in Nazionale il 26 settembre vittima di un problema al tendine della coscia destra. Ha deciso di operarsi e affronterà un lungo stop. Ipotesi di rientro in campo da fine febbraio."
@@ -6380,7 +6428,7 @@
       "medV": 5.25,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "5685": {
@@ -6410,7 +6458,7 @@
       "medV": 6.25,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5687": {
@@ -6440,8 +6488,11 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5694": {
     "club": "fiorentina",
@@ -6470,7 +6521,7 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "5695": {
@@ -6500,8 +6551,11 @@
       "medV": 5.75,
       "pres": 10
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5701": {
     "club": "cagliari",
@@ -6530,7 +6584,7 @@
       "medV": 5.5,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5707": {
@@ -6560,7 +6614,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "572": {
@@ -6590,7 +6644,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "Il portiere KO il 19 novembre in allenamento vittima della frattura della quinta vertebra lombare e ipotizziamo un rientro in campo da fine gennaio."
@@ -6623,7 +6677,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "5734": {
@@ -6653,7 +6707,7 @@
       "medV": 6.5,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5735": {
@@ -6683,8 +6737,11 @@
       "medV": 6.5,
       "pres": 5
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5739": {
     "club": "milan",
@@ -6713,7 +6770,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5742": {
@@ -6743,7 +6800,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 15,
     "status": null
   },
   "5750": {
@@ -6773,7 +6830,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 70,
     "status": {
       "kind": "warned",
       "text": ""
@@ -6806,8 +6863,11 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5757": {
     "club": "frosinone",
@@ -6836,8 +6896,11 @@
       "medV": 5.75,
       "pres": 12
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5761": {
     "club": "juventus",
@@ -6866,7 +6929,7 @@
       "medV": 6.25,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "5791": {
@@ -6896,7 +6959,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5792": {
@@ -6926,8 +6989,11 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5800": {
     "club": "lazio",
@@ -6956,7 +7022,7 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "5812": {
@@ -6986,7 +7052,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "5813": {
@@ -7016,7 +7082,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "5820": {
@@ -7046,7 +7112,7 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "5823": {
@@ -7076,7 +7142,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "5831": {
@@ -7106,7 +7172,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "5833": {
@@ -7136,8 +7202,11 @@
       "medV": 6.5,
       "pres": 11
     },
-    "startPct": null,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "injured",
+      "text": "il difensore vittima il 19 dicembre della lussazione della rotula e della rottura completa del tendine rotuleo del ginocchio sinistro nella sfida contro il Como. Operato, lungo stop e stagione finita con anticipo."
+    }
   },
   "5838": {
     "club": "monza",
@@ -7166,10 +7235,10 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Non al meglio per un guaio alla caviglia lamentato il 5 dicembre contro il Como. Da valutare i tempi di recupero, ma il suo 2026 è terminato anzitempo."
+      "text": "Non al meglio per un guaio alla caviglia lamentato il 5 dicembre contro il Como. Da valutare i tempi di recupero, ipotesi di rientro dalla metà di gennaio."
     }
   },
   "5840": {
@@ -7199,7 +7268,7 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "5841": {
@@ -7229,7 +7298,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5844": {
@@ -7259,7 +7328,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5850": {
@@ -7289,7 +7358,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5851": {
@@ -7319,7 +7388,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "5858": {
@@ -7349,7 +7418,7 @@
       "medV": 6.25,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il centrocampista fermo da metà dicembre per una lesione di secondo grado al retto femorale destro, recuperabile dall'inizio di febbraio."
@@ -7382,7 +7451,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5872": {
@@ -7412,7 +7481,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "5876": {
@@ -7442,7 +7511,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "5877": {
@@ -7472,10 +7541,10 @@
       "medV": 6.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il difensore ai box per un lieve risentimento al soleo della gamba destra, recuperabile dall'inizio di gennaio."
+      "text": "il difensore in ripresa da un lieve risentimento al soleo della gamba destra, recuperabile dall'inizio di gennaio ma da valutare la convocazione già contro il Sassuolo nella 17a giornata."
     }
   },
   "5878": {
@@ -7505,7 +7574,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "5880": {
@@ -7535,7 +7604,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "5882": {
@@ -7565,8 +7634,11 @@
       "medV": 6.5,
       "pres": 11
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5885": {
     "club": "fiorentina",
@@ -7595,8 +7667,11 @@
       "medV": 5.5,
       "pres": 5
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "5888": {
     "club": "torino",
@@ -7625,7 +7700,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5918": {
@@ -7655,7 +7730,7 @@
       "medV": 5.5,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "5946": {
@@ -7685,7 +7760,7 @@
       "medV": 5.75,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "5951": {
@@ -7715,7 +7790,7 @@
       "medV": 5.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5982": {
@@ -7745,7 +7820,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "5994": {
@@ -7775,7 +7850,7 @@
       "medV": 5.75,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "5995": {
@@ -7805,7 +7880,7 @@
       "medV": 5.75,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "5998": {
@@ -7835,7 +7910,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "6005": {
@@ -7865,7 +7940,7 @@
       "medV": 5.5,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "6010": {
@@ -7895,8 +7970,11 @@
       "medV": 5.75,
       "pres": 8
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6015": {
     "club": "lecce",
@@ -7925,10 +8003,10 @@
       "medV": 5.5,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il centrocampista KO a Napoli il 6 dicembre vittima di una lesione di primo grado del terzo inferiore del retto femorale della gamba destra. Assente nel prossimo turno di campionato, rientro dall'inizio di gennaio."
+      "text": "il centrocampista KO a Napoli il 6 dicembre vittima di una lesione di primo grado del terzo inferiore del retto femorale della gamba destra. Rientro dall'inizio di gennaio, ma da valutare la convocazione già per il 3 a Como."
     }
   },
   "6020": {
@@ -7958,7 +8036,7 @@
       "medV": 5.5,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6021": {
@@ -7988,7 +8066,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6024": {
@@ -8018,8 +8096,11 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6039": {
     "club": "juventus",
@@ -8048,7 +8129,7 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "Il difensore KO il 3 dicembre in Coppa Italia vittima di una disinserzione parziale del tendine del muscolo lungo adduttore. Lungo stop, ipotesi rientro dalla metà di febbraio."
@@ -8081,7 +8162,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6046": {
@@ -8111,10 +8192,10 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il difensore operato a fine giugno per una lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, in recupero e pronto a tornare in campo dalla fine di dicembre."
+      "text": "il difensore operato a fine giugno per una lesione del tendine prossimale del muscolo semimembranoso della coscia sinistra, in recupero e pronto a tornare in campo dall'inizio di gennaio."
     }
   },
   "6047": {
@@ -8144,7 +8225,7 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "6052": {
@@ -8174,7 +8255,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6054": {
@@ -8204,8 +8285,11 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": null,
-    "status": null
+    "startPct": 65,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6060": {
     "club": "sassuolo",
@@ -8234,7 +8318,7 @@
       "medV": 5.75,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "608": {
@@ -8264,10 +8348,10 @@
       "medV": 5.5,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Il colombiano non al meglio per un lieve affaticamento muscolare alla gamba lamentato sabato, non convocato poi per domenica in campionato contro il Cagliari. Da valutare."
+      "text": "Il colombiano non al meglio per un lieve affaticamento muscolare alla gamba che lo ha costretto a saltare la sfida contro il Cagliari. Da valutare in questa sosta natalizia in vista della ripresa il 2 gennaio contro il Venezia."
     }
   },
   "610": {
@@ -8297,7 +8381,7 @@
       "medV": 6.5,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "6125": {
@@ -8327,7 +8411,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6145": {
@@ -8357,10 +8441,10 @@
       "medV": 5.5,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "L'attaccante out anche per domenica contro il Venezia per noie fisiche. Da valutare in vista del prossimo turno di campionato."
+      "text": "L'attaccante out anche contro il Milan per noie fisiche. Da valutare in vista del prossimo turno di campionato."
     }
   },
   "6149": {
@@ -8390,7 +8474,7 @@
       "medV": 5.25,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "6151": {
@@ -8420,7 +8504,7 @@
       "medV": 6.0,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "6164": {
@@ -8450,7 +8534,7 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "6170": {
@@ -8480,7 +8564,7 @@
       "medV": 5.75,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "6189": {
@@ -8510,7 +8594,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6190": {
@@ -8540,7 +8624,7 @@
       "medV": 6.5,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "6191": {
@@ -8570,7 +8654,7 @@
       "medV": 6.5,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6202": {
@@ -8600,7 +8684,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il difensore costretto al cambio il 13 dicembre contro il Milan vittima di una lesione distrattiva di medio grado del bicipite femorale della coscia destra, il suo 2026 è terminato anzitempo e punta a tornare arruolabile dalla prima metà di gennaio."
@@ -8633,7 +8717,7 @@
       "medV": 7.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "6206": {
@@ -8663,11 +8747,8 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
-    "status": {
-      "kind": "suspended",
-      "text": "squalificato nella 16a giornata di campionato"
-    }
+    "startPct": 60,
+    "status": null
   },
   "6207": {
     "club": "parma",
@@ -8696,8 +8777,11 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "injured",
+      "text": "lo svedese KO il 19 dicembre sul campo del Sassuolo vittima di una lesione di basso grado dei muscoli flessori della coscia destra, recuperabile dalla metà di gennaio."
+    }
   },
   "6212": {
     "club": "udinese",
@@ -8726,7 +8810,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "6215": {
@@ -8756,7 +8840,7 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6217": {
@@ -8786,7 +8870,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "6218": {
@@ -8816,8 +8900,11 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6219": {
     "club": "sassuolo",
@@ -8846,11 +8933,8 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
-    "status": {
-      "kind": "injured",
-      "text": "il centrocampista fuori causa per un problema al ginocchio e fuori causa in questo inizio di campionato. Da valutare rientro da fine dicembre."
-    }
+    "startPct": 0,
+    "status": null
   },
   "6225": {
     "club": "bologna",
@@ -8879,8 +8963,11 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6229": {
     "club": "parma",
@@ -8909,8 +8996,11 @@
       "medV": 5.5,
       "pres": 15
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6238": {
     "club": "frosinone",
@@ -8939,7 +9029,7 @@
       "medV": 6.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6241": {
@@ -8969,7 +9059,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6243": {
@@ -8999,7 +9089,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6244": {
@@ -9029,7 +9119,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6245": {
@@ -9059,7 +9149,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6246": {
@@ -9089,7 +9179,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "6248": {
@@ -9119,7 +9209,7 @@
       "medV": 6.25,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6252": {
@@ -9149,7 +9239,7 @@
       "medV": 5.5,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 20,
     "status": null
   },
   "6271": {
@@ -9179,7 +9269,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6274": {
@@ -9209,11 +9299,8 @@
       "medV": 6.25,
       "pres": 12
     },
-    "startPct": null,
-    "status": {
-      "kind": "injured",
-      "text": "l'esterno dei nerazzurri costretto al cambio contro il Torino il 13 dicembre per un fastidio muscolare alla gamba chelo esclude venerdì sera contro il Lecce. Recuperabile dalla 17a giornata di campionato."
-    }
+    "startPct": 60,
+    "status": null
   },
   "6294": {
     "club": "fiorentina",
@@ -9242,7 +9329,7 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6319": {
@@ -9272,7 +9359,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "632": {
@@ -9302,7 +9389,7 @@
       "medV": 6.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6320": {
@@ -9332,7 +9419,7 @@
       "medV": 6.25,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "6344": {
@@ -9362,7 +9449,7 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "6372": {
@@ -9392,7 +9479,7 @@
       "medV": 6.75,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6397": {
@@ -9422,7 +9509,7 @@
       "medV": 5.75,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6398": {
@@ -9452,7 +9539,7 @@
       "medV": 6.5,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6403": {
@@ -9482,7 +9569,7 @@
       "medV": 5.5,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "6410": {
@@ -9512,7 +9599,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "6415": {
@@ -9542,7 +9629,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6424": {
@@ -9572,7 +9659,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6426": {
@@ -9602,7 +9689,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6434": {
@@ -9632,11 +9719,8 @@
       "medV": 5.5,
       "pres": 1
     },
-    "startPct": null,
-    "status": {
-      "kind": "injured",
-      "text": "il turco non al meglio per una sindrome influenzale lamentata venerdì, non convocato per sabato sera a Roma. Rientro dalla 17a giornata di campionato."
-    }
+    "startPct": 60,
+    "status": null
   },
   "6435": {
     "club": "atalanta",
@@ -9665,7 +9749,7 @@
       "medV": 6.75,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6462": {
@@ -9695,7 +9779,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6482": {
@@ -9725,7 +9809,7 @@
       "medV": 6.5,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6485": {
@@ -9755,7 +9839,7 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6495": {
@@ -9785,11 +9869,8 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
-    "status": {
-      "kind": "suspended",
-      "text": "squalificato nella 16a giornata di campionato"
-    }
+    "startPct": 90,
+    "status": null
   },
   "6496": {
     "club": "milan",
@@ -9818,7 +9899,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "6503": {
@@ -9848,7 +9929,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "6506": {
@@ -9878,7 +9959,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "6519": {
@@ -9908,7 +9989,7 @@
       "medV": 5.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "6523": {
@@ -9938,7 +10019,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6530": {
@@ -9968,7 +10049,7 @@
       "medV": 6.5,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6531": {
@@ -9998,7 +10079,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6534": {
@@ -10028,7 +10109,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6537": {
@@ -10058,8 +10139,11 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6549": {
     "club": "lecce",
@@ -10088,10 +10172,10 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "l'ala offensiva dei salentini ferma ai box per la frattura composta del malleolo mediale della caviglia destra rimediata nella seconda metà di ottobre, poi operato a inizio novembre. Lungo stop, ipotizziamo un rientro in campo da gennaio."
+      "text": "l'ala offensiva dei salentini ferma ai box per la frattura composta del malleolo mediale della caviglia destra rimediata nella seconda metà di ottobre, poi operato a inizio novembre. Lungo stop, ipotizziamo un rientro in campo da fine gennaio."
     }
   },
   "6556": {
@@ -10121,7 +10205,7 @@
       "medV": 6.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6569": {
@@ -10151,7 +10235,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "6572": {
@@ -10181,7 +10265,7 @@
       "medV": 6.25,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "6592": {
@@ -10211,7 +10295,7 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6593": {
@@ -10241,8 +10325,11 @@
       "medV": 5.75,
       "pres": 10
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6598": {
     "club": "cagliari",
@@ -10271,7 +10358,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6601": {
@@ -10301,7 +10388,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "6618": {
@@ -10331,8 +10418,11 @@
       "medV": 6.5,
       "pres": 9
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6629": {
     "club": "lazio",
@@ -10361,7 +10451,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "6631": {
@@ -10391,7 +10481,7 @@
       "medV": 6.25,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "6632": {
@@ -10421,7 +10511,7 @@
       "medV": 5.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 75,
     "status": null
   },
   "6638": {
@@ -10451,7 +10541,7 @@
       "medV": 5.5,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "6640": {
@@ -10481,7 +10571,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il centrocampista KO il 7 settembre contro il Lecce in casa vittima della rottura del legamento crociato anteriore. Verrà operato e costretto a un lungo stop (ipotizziamo un rientro da marzo)."
@@ -10514,7 +10604,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6642": {
@@ -10544,7 +10634,7 @@
       "medV": 6.0,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6643": {
@@ -10574,7 +10664,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6646": {
@@ -10604,7 +10694,7 @@
       "medV": 6.25,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6650": {
@@ -10634,7 +10724,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "6659": {
@@ -10664,7 +10754,7 @@
       "medV": 5.5,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "6660": {
@@ -10694,7 +10784,7 @@
       "medV": 5.5,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6662": {
@@ -10724,7 +10814,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "6663": {
@@ -10754,7 +10844,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6664": {
@@ -10784,7 +10874,7 @@
       "medV": 6.0,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": {
       "kind": "warned",
       "text": ""
@@ -10817,7 +10907,7 @@
       "medV": 5.75,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6669": {
@@ -10847,7 +10937,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "6671": {
@@ -10877,7 +10967,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6672": {
@@ -10907,7 +10997,7 @@
       "medV": 6.25,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6673": {
@@ -10937,10 +11027,10 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il difensore operato in estate per il perdurare di un problema all'anca e recuperabile dalla fine di dicembre."
+      "text": "il difensore operato in estate per il perdurare di un problema all'anca e recuperabile dall'inizio di gennaio."
     }
   },
   "6675": {
@@ -10970,10 +11060,10 @@
       "medV": 5.5,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "l'attaccante non al meglio per noie muscolari e non convocato per domenica a Firenze. Da valutare in vista della 17a giornata di campionato."
+      "text": "l'attaccante non al meglio per noie muscolari e non convocato nel turno precedente a Firenze. A rischio la sua convocazione anche nella 17a giornata di campionato contro la Juventus (3 gennaio)."
     }
   },
   "6677": {
@@ -11003,7 +11093,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "Il centrocampista fermo da metà novembre a causa di un fastidio al ginocchio (gli accertamenti diagnostici hanno evidenziato un piccolo distacco osteo-condrale) e operato il 26 novembre. Lungo stop, la sua stagione è, presumibilmente, terminata anzitempo."
@@ -11036,7 +11126,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "6680": {
@@ -11066,7 +11156,7 @@
       "medV": 5.5,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": {
       "kind": "warned",
       "text": ""
@@ -11099,7 +11189,7 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "6682": {
@@ -11129,7 +11219,7 @@
       "medV": 5.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6684": {
@@ -11159,7 +11249,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6717": {
@@ -11189,10 +11279,10 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il centrocampista canadese vittima a giugno nella gara dei Mondiali di una rottura di tibia e perone. Operato, punta a tornare in campo da inizio gennaio."
+      "text": "il centrocampista canadese vittima a giugno nella gara dei Mondiali di una rottura di tibia e perone. Operato, punta a tornare in campo da inizio gennaio e ora da valutare la convocazione nel prossimo turno contro l'Inter a San Siro."
     }
   },
   "6727": {
@@ -11222,7 +11312,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "6752": {
@@ -11252,7 +11342,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6766": {
@@ -11282,7 +11372,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "6783": {
@@ -11312,7 +11402,7 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "6809": {
@@ -11342,7 +11432,7 @@
       "medV": 5.5,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 70,
     "status": null
   },
   "6813": {
@@ -11372,7 +11462,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "6814": {
@@ -11402,7 +11492,7 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6815": {
@@ -11432,8 +11522,11 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6821": {
     "club": "venezia",
@@ -11462,7 +11555,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6822": {
@@ -11492,7 +11585,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "6826": {
@@ -11522,8 +11615,11 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6827": {
     "club": "fiorentina",
@@ -11552,7 +11648,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "6831": {
@@ -11582,7 +11678,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "6833": {
@@ -11612,7 +11708,7 @@
       "medV": 6.5,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "6844": {
@@ -11642,8 +11738,11 @@
       "medV": 5.5,
       "pres": 12
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6867": {
     "club": "como",
@@ -11672,8 +11771,11 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6869": {
     "club": "como",
@@ -11702,7 +11804,7 @@
       "medV": 6.5,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6875": {
@@ -11732,7 +11834,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6883": {
@@ -11762,7 +11864,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "6884": {
@@ -11792,8 +11894,11 @@
       "medV": 6.5,
       "pres": 11
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6889": {
     "club": "torino",
@@ -11822,7 +11927,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6890": {
@@ -11852,7 +11957,7 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 85,
     "status": {
       "kind": "warned",
       "text": ""
@@ -11885,7 +11990,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "6893": {
@@ -11915,7 +12020,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "6895": {
@@ -11945,7 +12050,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "6896": {
@@ -11975,7 +12080,7 @@
       "medV": 5.5,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "6897": {
@@ -12029,7 +12134,7 @@
       "medV": 6.0,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6903": {
@@ -12059,7 +12164,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "6904": {
@@ -12089,7 +12194,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 70,
     "status": null
   },
   "6908": {
@@ -12119,7 +12224,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6916": {
@@ -12149,7 +12254,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6917": {
@@ -12179,7 +12284,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "6925": {
@@ -12209,8 +12314,11 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6956": {
     "club": "udinese",
@@ -12239,7 +12347,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6966": {
@@ -12269,7 +12377,7 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "6967": {
@@ -12299,7 +12407,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "6977": {
@@ -12329,7 +12437,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "6980": {
@@ -12359,7 +12467,7 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "6981": {
@@ -12389,7 +12497,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6984": {
@@ -12419,7 +12527,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "6985": {
@@ -12449,7 +12557,7 @@
       "medV": 5.5,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "6986": {
@@ -12479,8 +12587,11 @@
       "medV": 5.5,
       "pres": 6
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "6989": {
     "club": "lecce",
@@ -12509,7 +12620,7 @@
       "medV": 5.5,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "6990": {
@@ -12539,7 +12650,7 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "6994": {
@@ -12569,9 +12680,9 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 60,
     "status": {
-      "kind": "warned",
+      "kind": "doubtful",
       "text": ""
     }
   },
@@ -12602,8 +12713,11 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7008": {
     "club": "milan",
@@ -12632,7 +12746,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7012": {
@@ -12662,7 +12776,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": {
       "kind": "warned",
       "text": ""
@@ -12695,7 +12809,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7017": {
@@ -12725,7 +12839,7 @@
       "medV": 6.0,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7023": {
@@ -12755,7 +12869,7 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7027": {
@@ -12785,7 +12899,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7036": {
@@ -12815,8 +12929,11 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7048": {
     "club": "roma",
@@ -12845,7 +12962,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "7060": {
@@ -12875,8 +12992,11 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7068": {
     "club": "bologna",
@@ -12905,7 +13025,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "7069": {
@@ -12935,8 +13055,11 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7070": {
     "club": "inter",
@@ -12965,7 +13088,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7071": {
@@ -12995,7 +13118,7 @@
       "medV": 6.5,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7078": {
@@ -13025,7 +13148,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "7092": {
@@ -13055,7 +13178,7 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 20,
     "status": null
   },
   "7120": {
@@ -13085,7 +13208,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7125": {
@@ -13115,7 +13238,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "7126": {
@@ -13145,8 +13268,11 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7127": {
     "club": "como",
@@ -13175,10 +13301,10 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "l'esterno offensivo dei lariani KO il 12 dicembre contro il Bologna vittima di un guaio muscolare alla gamba che andrà valutato. Forfait per sabato a Milano contro i rossoneri."
+      "text": "l'esterno offensivo dei lariani KO il 12 dicembre contro il Bologna vittima di un guaio muscolare alla gamba, forfait anche nel prossimo turno contro il Lecce. Da valutare in vista della 18a di campionato."
     }
   },
   "7128": {
@@ -13208,7 +13334,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7129": {
@@ -13238,10 +13364,10 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Il calciatore si è infortunato in allenamento il 20 ottobre vittima di un problema muscolare al quadricipite alto. Si ipotizza un ritorno in campo dalla fine di dicembre."
+      "text": "Il calciatore si è infortunato in allenamento il 20 ottobre vittima di un problema muscolare al quadricipite alto. Si ipotizza un ritorno in campo dall'inizio di gennaio, ma da valutare la convocazione il 3 contro il Lecce."
     }
   },
   "7131": {
@@ -13271,7 +13397,7 @@
       "medV": 6.0,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7138": {
@@ -13301,7 +13427,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7146": {
@@ -13331,7 +13457,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7154": {
@@ -13361,7 +13487,7 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "7156": {
@@ -13391,7 +13517,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 15,
     "status": null
   },
   "7157": {
@@ -13421,7 +13547,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7158": {
@@ -13451,7 +13577,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7159": {
@@ -13481,7 +13607,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 20,
     "status": null
   },
   "7161": {
@@ -13511,8 +13637,11 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7162": {
     "club": "napoli",
@@ -13541,7 +13670,7 @@
       "medV": 5.5,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "L'attaccante KO il 16 dicembre in Coppa Italia vittima di una lesione di alto grado del bicipite femorale destro, rientro in campo da metà febbraio."
@@ -13574,7 +13703,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7165": {
@@ -13604,10 +13733,10 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il centrocampista frenato da noie fisiche, da valutare in vista della 17a di campionato."
+      "text": "il centrocampista frenato da noie fisiche, da valutare in vista della 17a di campionato contro il Genoa."
     }
   },
   "7172": {
@@ -13637,7 +13766,7 @@
       "medV": 5.5,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "7175": {
@@ -13667,8 +13796,11 @@
       "medV": 5.5,
       "pres": 8
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7181": {
     "club": "roma",
@@ -13697,10 +13829,10 @@
       "medV": 6.5,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 55,
     "status": {
-      "kind": "injured",
-      "text": "il brasiliano KO in campionato a Bologna il 5 dicembre vittima di una lesione di grado intermedio del muscolo adduttore lungo della gamba sinistra. Recuperabile dalla prima metà di gennaio."
+      "kind": "doubtful",
+      "text": ""
     }
   },
   "7182": {
@@ -13730,7 +13862,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "7183": {
@@ -13760,7 +13892,7 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7198": {
@@ -13790,7 +13922,7 @@
       "medV": 5.5,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7202": {
@@ -13820,7 +13952,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7203": {
@@ -13850,7 +13982,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7208": {
@@ -13880,7 +14012,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "7209": {
@@ -13910,7 +14042,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7211": {
@@ -13940,7 +14072,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7212": {
@@ -13970,7 +14102,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7213": {
@@ -14000,7 +14132,7 @@
       "medV": 5.5,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "7219": {
@@ -14030,7 +14162,7 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7220": {
@@ -14060,7 +14192,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il cursore di fascia destra dei granata frenato da una lussazione alla spalla destra da trauma contusivo nel match di Genova (6 dicembre). Operato, recuperabile dalla prima metà di febbraio."
@@ -14093,10 +14225,10 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e ipotizziamo un rientro da febbraio."
+      "text": "il centrocampista azzurro fermo dal 21 novembre per una lesione di alto grado del bicipite femorale della coscia sinistra. Lungo stop e rientro da inizio febbraio."
     }
   },
   "7232": {
@@ -14126,7 +14258,7 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "7235": {
@@ -14156,7 +14288,7 @@
       "medV": 6.0,
       "pres": 16
     },
-    "startPct": null,
+    "startPct": 90,
     "status": {
       "kind": "warned",
       "text": ""
@@ -14189,7 +14321,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": {
       "kind": "warned",
       "text": ""
@@ -14222,7 +14354,7 @@
       "medV": 5.75,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 60,
     "status": {
       "kind": "warned",
       "text": ""
@@ -14255,7 +14387,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7249": {
@@ -14285,7 +14417,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7252": {
@@ -14315,7 +14447,7 @@
       "medV": 5.5,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7253": {
@@ -14345,7 +14477,7 @@
       "medV": 5.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "7255": {
@@ -14375,10 +14507,10 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Il difensore si è fermato nella rifinitura di venerdì pomeriggio per un affaticamento muscolare alla gamba destra e non è stato convocato contro il Sassuolo. Da valutare."
+      "text": "Il difensore si è fermato nella rifinitura del 18 dicembre per un affaticamento muscolare alla gamba destra e non è stato convocato contro il Sassuolo. Da valutare in questa sosta in vista della sfida contro il Napoli del 3 gennaio."
     }
   },
   "7260": {
@@ -14408,7 +14540,7 @@
       "medV": 6.5,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7268": {
@@ -14438,7 +14570,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7272": {
@@ -14468,8 +14600,11 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7274": {
     "club": "cagliari",
@@ -14498,7 +14633,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7276": {
@@ -14528,8 +14663,11 @@
       "medV": 6.0,
       "pres": 4
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7294": {
     "club": "fiorentina",
@@ -14558,7 +14696,7 @@
       "medV": 5.5,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il terzino mancino viola KO il 7 dicembre contro il Cagliari vittima di una lesione mio-tendinea del bicipite femorale della coscia destra, tentativo di rientro dall'inizio di febbraio."
@@ -14591,7 +14729,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "7307": {
@@ -14645,7 +14783,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "7312": {
@@ -14675,7 +14813,7 @@
       "medV": 5.5,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7313": {
@@ -14705,7 +14843,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7314": {
@@ -14735,7 +14873,7 @@
       "medV": 6.5,
       "pres": 13
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "7317": {
@@ -14765,7 +14903,7 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7318": {
@@ -14795,10 +14933,10 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Lavoro a parte nei giorni scorsi a Martignano per il centrocampista a causa di un fastidioso mal di schiena, forfait anche per sabato contro l'Inter. Da valutare."
+      "text": "Lavoro a parte nei giorni scorsi a Martignano per il centrocampista a causa di un fastidioso mal di schiena, forfait anche nel prossimo turno a Como. Da valutare."
     }
   },
   "7319": {
@@ -14828,7 +14966,7 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "7322": {
@@ -14858,7 +14996,7 @@
       "medV": 5.5,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 100,
     "status": null
   },
   "7326": {
@@ -14888,7 +15026,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7329": {
@@ -14918,7 +15056,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "7332": {
@@ -14948,7 +15086,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7337": {
@@ -14978,7 +15116,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "7338": {
@@ -15008,7 +15146,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7341": {
@@ -15038,7 +15176,7 @@
       "medV": 6.5,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "7342": {
@@ -15068,7 +15206,7 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7345": {
@@ -15098,7 +15236,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7346": {
@@ -15128,7 +15266,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7347": {
@@ -15158,8 +15296,11 @@
       "medV": 5.5,
       "pres": 13
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7349": {
     "club": "torino",
@@ -15188,7 +15329,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7351": {
@@ -15218,7 +15359,7 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 70,
     "status": null
   },
   "7356": {
@@ -15248,7 +15389,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7357": {
@@ -15278,7 +15419,7 @@
       "medV": 6.5,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 10,
     "status": null
   },
   "7363": {
@@ -15308,7 +15449,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "7374": {
@@ -15338,11 +15479,8 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
-    "status": {
-      "kind": "suspended",
-      "text": "squalificato nella 16a giornata di campionato"
-    }
+    "startPct": 80,
+    "status": null
   },
   "7392": {
     "club": "udinese",
@@ -15371,7 +15509,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7396": {
@@ -15401,7 +15539,7 @@
       "medV": 5.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7407": {
@@ -15431,7 +15569,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7408": {
@@ -15461,7 +15599,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 20,
     "status": null
   },
   "7409": {
@@ -15491,7 +15629,7 @@
       "medV": 5.5,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "7410": {
@@ -15521,7 +15659,7 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "7411": {
@@ -15551,7 +15689,7 @@
       "medV": 6.5,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7412": {
@@ -15581,7 +15719,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7413": {
@@ -15611,7 +15749,7 @@
       "medV": 5.5,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "7414": {
@@ -15641,8 +15779,11 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7418": {
     "club": "udinese",
@@ -15671,7 +15812,7 @@
       "medV": 5.5,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7436": {
@@ -15701,7 +15842,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7449": {
@@ -15731,7 +15872,7 @@
       "medV": 5.5,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7453": {
@@ -15761,7 +15902,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "7454": {
@@ -15791,7 +15932,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 15,
     "status": null
   },
   "7456": {
@@ -15821,7 +15962,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 20,
     "status": null
   },
   "7457": {
@@ -15851,7 +15992,7 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "7463": {
@@ -15881,7 +16022,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "7464": {
@@ -15911,8 +16052,11 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "suspended",
+      "text": "squalificato nella 17a giornata di campionato"
+    }
   },
   "7466": {
     "club": "frosinone",
@@ -15941,7 +16085,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7467": {
@@ -15971,8 +16115,11 @@
       "medV": 6.0,
       "pres": 13
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7468": {
     "club": "frosinone",
@@ -16001,7 +16148,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7469": {
@@ -16031,7 +16178,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "7470": {
@@ -16061,7 +16208,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7471": {
@@ -16091,7 +16238,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7472": {
@@ -16121,7 +16268,7 @@
       "medV": 6.5,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7473": {
@@ -16151,7 +16298,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7474": {
@@ -16181,7 +16328,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7475": {
@@ -16211,7 +16358,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "7476": {
@@ -16241,7 +16388,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7477": {
@@ -16271,7 +16418,7 @@
       "medV": 5.75,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7478": {
@@ -16301,10 +16448,10 @@
       "medV": 5.75,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il difensore costretto al cambio a Milano contro i rossoneri a fine agosto per un guaio alla spalla che ha richiesto l'intervento chirurgico. Lungo stop e rientro dalla fine di dicembre."
+      "text": "il difensore costretto al cambio a Milano contro i rossoneri a fine agosto per un guaio alla spalla che ha richiesto l'intervento chirurgico. Lungo stop e rientro dall'inizio di gennaio."
     }
   },
   "7481": {
@@ -16334,7 +16481,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7482": {
@@ -16364,7 +16511,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "7483": {
@@ -16394,7 +16541,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 50,
     "status": null
   },
   "7484": {
@@ -16424,7 +16571,7 @@
       "medV": 5.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7485": {
@@ -16454,7 +16601,7 @@
       "medV": 6.0,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7523": {
@@ -16484,7 +16631,7 @@
       "medV": 7.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7525": {
@@ -16514,7 +16661,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7526": {
@@ -16544,8 +16691,11 @@
       "medV": 6.0,
       "pres": 6
     },
-    "startPct": null,
-    "status": null
+    "startPct": 50,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7528": {
     "club": "bologna",
@@ -16574,7 +16724,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7529": {
@@ -16604,7 +16754,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "7531": {
@@ -16634,7 +16784,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7532": {
@@ -16664,7 +16814,7 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il difensore costretto all'operazione a metà dicembre per il perdurare di un fastidio al ginocchio destro, ritorno in campo dalla fine di gennaio."
@@ -16697,7 +16847,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "7534": {
@@ -16727,7 +16877,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "7535": {
@@ -16757,7 +16907,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7536": {
@@ -16787,8 +16937,11 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7537": {
     "club": "genoa",
@@ -16817,7 +16970,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7538": {
@@ -16847,7 +17000,7 @@
       "medV": 6.0,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7540": {
@@ -16877,7 +17030,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 15,
     "status": null
   },
   "7545": {
@@ -16907,7 +17060,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7546": {
@@ -16937,7 +17090,7 @@
       "medV": 6.5,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7547": {
@@ -16967,8 +17120,11 @@
       "medV": 5.5,
       "pres": 5
     },
-    "startPct": null,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "injured",
+      "text": "l'attaccante non convocato contro il Toro nel turno precedente di campionato per un fastidio ai flessori della coscia sinistra, ora a rischio la sua presenza anche nella 17a giornata contro il Genoa. Da valutare."
+    }
   },
   "7548": {
     "club": "cagliari",
@@ -16997,7 +17153,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 20,
     "status": null
   },
   "7550": {
@@ -17027,7 +17183,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "7551": {
@@ -17057,7 +17213,7 @@
       "medV": 6.5,
       "pres": 15
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7553": {
@@ -17087,7 +17243,7 @@
       "medV": 5.5,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 35,
     "status": null
   },
   "7554": {
@@ -17117,7 +17273,7 @@
       "medV": 6.0,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7556": {
@@ -17147,8 +17303,11 @@
       "medV": 6.75,
       "pres": 12
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7557": {
     "club": "lecce",
@@ -17177,7 +17336,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7560": {
@@ -17207,7 +17366,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7561": {
@@ -17237,8 +17396,11 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
-    "status": null
+    "startPct": 55,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7563": {
     "club": "napoli",
@@ -17267,8 +17429,11 @@
       "medV": 6.5,
       "pres": 5
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7564": {
     "club": "sassuolo",
@@ -17297,7 +17462,7 @@
       "medV": 6.25,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
       "text": "il difensore KO l'11 ottobre contro il Milan vittima di una lesione al crociato anteriore del ginocchio sinistro. Lungo stop, ipotesi rientro in campo da aprile."
@@ -17330,7 +17495,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7571": {
@@ -17360,7 +17525,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7572": {
@@ -17390,7 +17555,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "7573": {
@@ -17420,7 +17585,7 @@
       "medV": 5.5,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7574": {
@@ -17450,7 +17615,7 @@
       "medV": 5.75,
       "pres": 10
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7575": {
@@ -17480,7 +17645,7 @@
       "medV": 5.75,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "7579": {
@@ -17510,7 +17675,7 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7580": {
@@ -17540,10 +17705,10 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dalla fine di dicembre."
+      "text": "il difensore KO l'8 novembre a Napoli vittima di una lesione muscolare di secondo grado al flessore della gamba. Recuperabile dall'inizio di gennaio, ma da valutare la convocazione nella trasferta di Firenze."
     }
   },
   "7581": {
@@ -17645,7 +17810,7 @@
       "medV": 6.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 80,
     "status": null
   },
   "7600": {
@@ -17675,7 +17840,7 @@
       "medV": 6.0,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "7602": {
@@ -17705,8 +17870,11 @@
       "medV": 5.5,
       "pres": 13
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7603": {
     "club": "juventus",
@@ -17735,10 +17903,10 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da aprile."
+      "text": "Il portiere out dal 20 settembre per una lesione al crociato anteriore del ginocchio destro. Operazione chirurgica e lungo stop, rientro da fine aprile."
     }
   },
   "7604": {
@@ -17768,7 +17936,7 @@
       "medV": 6.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "7605": {
@@ -17798,7 +17966,7 @@
       "medV": 5.5,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7608": {
@@ -17828,7 +17996,7 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7609": {
@@ -17882,7 +18050,7 @@
       "medV": 6.5,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7611": {
@@ -17912,7 +18080,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "7612": {
@@ -17942,8 +18110,11 @@
       "medV": 6.0,
       "pres": 7
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7615": {
     "club": "parma",
@@ -17972,7 +18143,7 @@
       "medV": 5.75,
       "pres": 6
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7618": {
@@ -18002,8 +18173,11 @@
       "medV": 6.25,
       "pres": 6
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7619": {
     "club": "lecce",
@@ -18032,8 +18206,11 @@
       "medV": 5.5,
       "pres": 10
     },
-    "startPct": null,
-    "status": null
+    "startPct": 60,
+    "status": {
+      "kind": "doubtful",
+      "text": ""
+    }
   },
   "7620": {
     "club": "monza",
@@ -18062,7 +18239,7 @@
       "medV": 6.0,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7621": {
@@ -18092,7 +18269,7 @@
       "medV": 5.75,
       "pres": 8
     },
-    "startPct": null,
+    "startPct": 55,
     "status": null
   },
   "7622": {
@@ -18122,7 +18299,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7623": {
@@ -18152,7 +18329,7 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7624": {
@@ -18182,7 +18359,7 @@
       "medV": 6.0,
       "pres": 12
     },
-    "startPct": null,
+    "startPct": 85,
     "status": null
   },
   "7625": {
@@ -18212,8 +18389,11 @@
       "medV": 6.0,
       "pres": 5
     },
-    "startPct": null,
-    "status": null
+    "startPct": 0,
+    "status": {
+      "kind": "injured",
+      "text": "il centrocampista offensivo viola si è fermato il 20 dicembre contro il Bologna al Franchi per un fastidio alla caviglia che andrà valutato. Verso il forfait nella 17a contro la Lazio."
+    }
   },
   "7626": {
     "club": "atalanta",
@@ -18242,7 +18422,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 5,
     "status": null
   },
   "7627": {
@@ -18272,10 +18452,10 @@
       "medV": 6.25,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "Lavoro a parte negli ultimi giorni per l'attaccante a causa di un problema al tendine d'Achille. Out nelle precedenti sette gare di campionato, forfait anche per domenica a Firenze. Da valutare rientro tra i convocati in vista della 17a giornata."
+      "text": "fuori dalla seconda metà di ottobre a causa di un problema al tendine d'Achille, ipotizziamo un rientro tra i convocati dell'attaccante dalla metà di gennaio."
     }
   },
   "7628": {
@@ -18305,7 +18485,7 @@
       "medV": 5.5,
       "pres": 11
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "7629": {
@@ -18335,7 +18515,7 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "7630": {
@@ -18389,7 +18569,7 @@
       "medV": 5.0,
       "pres": 4
     },
-    "startPct": null,
+    "startPct": 15,
     "status": null
   },
   "7635": {
@@ -18443,7 +18623,7 @@
       "medV": 5.5,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 30,
     "status": null
   },
   "7648": {
@@ -18521,7 +18701,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "7653": {
@@ -18551,7 +18731,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 1,
     "status": null
   },
   "7655": {
@@ -18605,7 +18785,7 @@
       "medV": 6.5,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "7669": {
@@ -18659,7 +18839,7 @@
       "medV": 6.5,
       "pres": 14
     },
-    "startPct": null,
+    "startPct": 90,
     "status": null
   },
   "787": {
@@ -18689,7 +18869,7 @@
       "medV": null,
       "pres": 0
     },
-    "startPct": null,
+    "startPct": 0,
     "status": null
   },
   "791": {
@@ -18719,7 +18899,7 @@
       "medV": 5.0,
       "pres": 1
     },
-    "startPct": null,
+    "startPct": 25,
     "status": null
   },
   "795": {
@@ -18749,7 +18929,7 @@
       "medV": 6.0,
       "pres": 9
     },
-    "startPct": null,
+    "startPct": 60,
     "status": null
   },
   "801": {
@@ -18779,7 +18959,7 @@
       "medV": 5.5,
       "pres": 2
     },
-    "startPct": null,
+    "startPct": 40,
     "status": null
   },
   "827": {
@@ -18809,10 +18989,10 @@
       "medV": 6.0,
       "pres": 3
     },
-    "startPct": null,
+    "startPct": 0,
     "status": {
       "kind": "injured",
-      "text": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da fine febbraio."
+      "text": "il metronomo del centrocampo bianconero ha rimediato la rottura del menisco esterno del ginocchio. Verrà operato a Lione a stretto giro. Lungo stop e possibilità di rivederlo in campo da inizio marzo."
     }
   }
 }
